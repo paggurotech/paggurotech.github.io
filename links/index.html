@@ -48,7 +48,7 @@ footer{text-align:center;color:#B9B5AB;font-size:14px}
 <nav class="links" aria-label="Contato">
 <a class="btn primary" id="zap-consultoria" href="#"><span>Contratar a consultoria<small id="zap-consultoria-sub">Fale com a gente no WhatsApp</small></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="btn" id="zap-apresentacao" href="#"><span>Receber a apresentação no WhatsApp<small id="zap-apresentacao-sub">Enviamos o material e tiramos dúvidas</small></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="btn" href="https://www.instagram.com/paggurotech"><span>Instagram<small>@paggurotech</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn" href="https://www.instagram.com/paggurotech"><span>Instagram<small>Acompanhe o nosso dia a dia</small></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="btn" href="../"><span>Conhecer a Pagguro Tech<small>O que fazemos e como contratar</small></span><span class="arrow" aria-hidden="true">→</span></a>
 <a class="btn" id="email" href="#"><span>E-mail<small id="email-sub">[SEU E-MAIL]</small></span><span class="arrow" aria-hidden="true">→</span></a>
 </nav>
@@ -82,7 +82,7 @@ function zap(id, subId, msg) {
 zap("zap-consultoria", "zap-consultoria-sub", "Olá! Quero contratar a consultoria da Pagguro Tech.");
 zap("zap-apresentacao", "zap-apresentacao-sub", "Olá! Quero receber a apresentação da Pagguro Tech.");
 const mail = document.getElementById("email");
-if (EMAIL) { mail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Contato pelo site"); document.getElementById("email-sub").textContent = EMAIL; }
+if (EMAIL) { mail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Contato pelo site"); document.getElementById("email-sub").textContent = "Escreva para a gente"; }
 else { mail.classList.add("pending"); mail.setAttribute("aria-disabled", "true"); }
 </script>
 </body>
