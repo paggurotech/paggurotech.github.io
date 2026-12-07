@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagguro Tech — Automação, IA e conteúdo para empresas</title>
+<meta name="description" content="Assessoria digital, soluções tecnológicas, marketing digital, produtos digitais e agentes de IA para empresas que querem crescer sem inchar o time.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F4EE;color:#16181D;font-family:'Inter',Arial,sans-serif;line-height:1.55;font-size:17px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02}
+h2{font-size:clamp(30px,4.5vw,46px);line-height:1.08}
+h3{font-size:22px;line-height:1.2}
+p{margin:0;text-wrap:pretty}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B8431B}
+.dark{background:#14171C;color:#F6F4EE}
+.dark .eyebrow{color:#F58A5E}
+.dark .muted{color:#D9D5CA}
+.muted{color:#4A4E57}
+section{padding:72px 0}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.03em;color:inherit;text-decoration:none}
+.brand span{font-weight:500}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+nav a{color:#D9D5CA;text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{color:#F58A5E}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:14px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid #F0683A;background:#F0683A;color:#14171C}
+.btn:hover{background:#F58A5E;border-color:#F58A5E}
+.btn.ghost{background:transparent;color:inherit;border-color:#5A606B}
+.btn.ghost:hover{border-color:#F58A5E;background:transparent}
+a:focus-visible{outline:3px solid #F58A5E;outline-offset:3px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:48px 0 88px}
+.hero .txt{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero .art{flex:1 1 240px;display:flex;justify-content:center}
+.hero .art svg{width:min(340px,70vw);height:auto}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.head{display:flex;flex-direction:column;gap:12px;margin-bottom:36px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#FFFDF8;border:2px solid #E3DED2;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card.accent{background:#F0683A;border-color:#F0683A;color:#14171C}
+.card .step{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B8431B}
+.dark .card{background:#1C2027;border-color:#3A3F48}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
+.num{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:700;line-height:1;color:#F0683A;letter-spacing:-0.03em}
+.freq{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.freq li{background:#FFFDF8;border:2px solid #E3DED2;border-radius:14px;padding:18px 22px}
+.freq strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:20px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+footer{padding:28px 0;font-size:14px;color:#B9B5AB;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#D9D5CA}
+</style>
+</head>
+<body>
+<div class="dark">
+<div class="wrap">
+<div class="top">
+<a class="brand" href="./"><svg width="46" height="42" viewBox="0 0 240 220" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Paguro robô, símbolo da Pagguro Tech"><g stroke="#F6F4EE" stroke-width="5"><path d="M150 46V26"/><path d="M166 56l14-16h16"/><path d="M180 72l14-14h18"/><circle cx="150" cy="19" r="6"/><circle cx="203" cy="40" r="6"/><circle cx="219" cy="58" r="6"/></g><circle cx="128" cy="104" r="64" fill="#F0683A"/><path d="M118 104a10 10 0 0 1 20 0a20 20 0 0 1-40 0a30 30 0 0 1 60 0a40 40 0 0 1-80 0a50 50 0 0 1 100 0" stroke="#14171C" stroke-width="9"/><g stroke="#F6F4EE" stroke-width="10"><path d="M84 152q-26 6-38 30"/><path d="M104 164q-14 14-14 38"/><path d="M128 168q-2 18 8 36"/><path d="M152 164q8 14 24 22"/></g><g stroke="#F6F4EE" stroke-width="6"><path d="M72 84q-14-10-14-28"/><path d="M84 70q-6-12-2-26"/></g><circle cx="58" cy="48" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/><circle cx="82" cy="36" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/></svg><div>pagguro<span> tech</span></div></a>
+<nav aria-label="Seções"><a href="#eixos">O que fazemos</a><a href="#contratar">Como contratar</a><a href="#contato">Contato</a></nav>
+</div>
+<header class="hero">
+<div class="txt">
+<p class="eyebrow">Tecnologia · IA · Conteúdo</p>
+<h1>Menos trabalho manual. Mais <span style="color:#F0683A">entrega.</span></h1>
+<p class="muted" style="font-size:20px;max-width:560px">Automação, IA e conteúdo para empresas que querem crescer sem inchar o time.</p>
+<div class="cta"><a class="btn" href="https://wa.me/5561996788858?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20a%20Pagguro%20Tech.">Falar no WhatsApp</a><a class="btn ghost" href="https://claude.ai/artifact/YDNVRfFu9PhLs87Hp6fva2">Ver a apresentação</a></div>
+</div>
+<div class="art"><svg width="340" height="312" viewBox="0 0 240 220" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke="#F6F4EE" stroke-width="5"><path d="M150 46V26"/><path d="M166 56l14-16h16"/><path d="M180 72l14-14h18"/><circle cx="150" cy="19" r="6"/><circle cx="203" cy="40" r="6"/><circle cx="219" cy="58" r="6"/></g><circle cx="128" cy="104" r="64" fill="#F0683A"/><path d="M118 104a10 10 0 0 1 20 0a20 20 0 0 1-40 0a30 30 0 0 1 60 0a40 40 0 0 1-80 0a50 50 0 0 1 100 0" stroke="#14171C" stroke-width="9"/><g stroke="#F6F4EE" stroke-width="10"><path d="M84 152q-26 6-38 30"/><path d="M104 164q-14 14-14 38"/><path d="M128 168q-2 18 8 36"/><path d="M152 164q8 14 24 22"/></g><g stroke="#F6F4EE" stroke-width="6"><path d="M72 84q-14-10-14-28"/><path d="M84 70q-6-12-2-26"/></g><circle cx="58" cy="48" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/><circle cx="82" cy="36" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/></svg></div>
+</header>
+</div>
+</div>
+
+<main>
+<section id="eixos"><div class="wrap">
+<div class="head"><p class="eyebrow">O que entregamos</p><h2>Cinco eixos, uma equipe só</h2></div>
+<div class="grid">
+<div class="card"><h3>Assessoria digital</h3><p class="muted">Diagnóstico e orientação contínua em tecnologia, IA e marketing, para decidir o que fazer primeiro.</p></div>
+<div class="card"><h3>Soluções tecnológicas</h3><p class="muted">Apps, sistemas, portais, integrações, dados e bots de atendimento sob medida.</p></div>
+<div class="card"><h3>Marketing digital</h3><p class="muted">Posicionamento, calendário de conteúdo e produção automatizada de vídeos e posts.</p></div>
+<div class="card"><h3>Criação de produtos digitais</h3><p class="muted">Da ideia ao produto no ar: desenho, construção e lançamento de apps e plataformas.</p></div>
+<div class="card"><h3>Agentes de IA</h3><p class="muted">Agentes e robôs que executam rotinas em SAP, TOTVS, Microsoft 365 e sistemas web.</p></div>
+<div class="card accent"><h3>Não sabe por onde começar?</h3><p>Conte onde seu time perde tempo. A gente responde com o que dá para automatizar primeiro.</p></div>
+</div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="head"><p class="eyebrow">De onde viemos</p><h2>Experiência de projeto grande, no seu negócio</h2></div>
+<div class="nums">
+<div><div class="num">9+</div><p class="muted">anos em tecnologia, dados e IA</p></div>
+<div><div class="num">19.751</div><p class="muted">matérias com vídeo migradas em um grupo de mídia, 96% sem falha</p></div>
+<div><div class="num">1.519</div><p class="muted">fazendas em uma plataforma do agro integrada ao SAP</p></div>
+</div>
+</div></section>
+
+<section id="contratar"><div class="wrap">
+<div class="head"><p class="eyebrow">Como contratar</p><h2>Três formas de trabalhar com a gente</h2></div>
+<div class="grid">
+<div class="card"><p class="step">Orientação</p><h3>Consultoria por encontros</h3><p class="muted">Encontros online por Meet ou Teams. Nós orientamos, sua equipe executa.</p></div>
+<div class="card"><p class="step">Entrega definida</p><h3>Projeto de escopo fechado</h3><p class="muted">Uma solução com escopo, prazo e entrega combinados antes de começar.</p></div>
+<div class="card"><p class="step">Time dedicado</p><h3>Squad alocado</h3><p class="muted">Um time da Pagguro Tech dentro da sua empresa, integrado às suas prioridades.</p></div>
+</div>
+<h3 style="margin:40px 0 16px">Consultoria no seu ritmo</h3>
+<ul class="freq"><li><strong>Semanal</strong><span class="muted">1 encontro por semana</span></li><li><strong>Quinzenal</strong><span class="muted">1 encontro a cada 15 dias</span></li><li><strong>Mensal</strong><span class="muted">1 encontro por mês</span></li></ul>
+</div></section>
+
+<section id="contato" class="dark"><div class="wrap">
+<div class="head"><p class="eyebrow">Comece por aqui</p><h2>Onde seu time perde tempo hoje?</h2><p class="muted" style="font-size:19px">Conte em uma mensagem. A gente responde com o que dá para automatizar primeiro.</p></div>
+<div class="contact">
+<a class="btn" href="https://wa.me/5561996788858?text=Ol%C3%A1%21%20Quero%20um%20diagn%C3%B3stico%20da%20Pagguro%20Tech.">Pedir diagnóstico no WhatsApp</a>
+<a class="btn ghost" href="https://wa.me/5561996788858?text=Ol%C3%A1%21%20Quero%20contratar%20a%20consultoria%20da%20Pagguro%20Tech.">Contratar a consultoria</a>
+<a class="btn ghost" href="https://www.instagram.com/paggurotech">Instagram @paggurotech</a>
+<a class="btn ghost" href="mailto:contact.lucasaquino@gmail.com">contact.lucasaquino@gmail.com</a>
+</div>
+<footer><span>© 2026 Pagguro Tech</span><a href="links.html">Todos os links</a></footer>
+</div></section>
+</main>
+</body>
+</html>
