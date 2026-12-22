@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://paggurotech.github.io/v2/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -182,12 +182,140 @@ footer{padding:28px 0;font-size:14px;color:#B9B5AB;display:flex;flex-wrap:wrap;j
 footer a{color:#D9D5CA}
 .zap-flutuante{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#F0683A;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
 .zap-flutuante:hover{background:#F58A5E}
+
+/* ===== Réplica do WhatsApp (Maré) ===== */
+.zap-demo{display:flex;flex-direction:column;gap:14px;align-items:center}
+.zap-ctrl{width:100%;max-width:380px;display:flex;flex-direction:column;gap:10px}
+.zap-ctrl label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#B9B5AB}
+.zap-ctrl input{width:100%;min-height:46px;border-radius:12px;border:2px solid #3A3F48;background:#1C2027;color:#F6F4EE;padding:10px 14px;font:inherit;font-size:16px}
+.zap-ctrl input:focus{outline:none;border-color:#F0683A}
+.segs{display:flex;flex-wrap:wrap;gap:8px}
+.segs button{font:inherit;font-size:13.5px;font-weight:600;min-height:36px;padding:5px 12px;border-radius:999px;border:2px solid #3A3F48;background:transparent;color:#D9D5CA;cursor:pointer}
+.segs button[aria-pressed="true"]{background:#F0683A;border-color:#F0683A;color:#14171C}
+.iphone{position:relative;width:100%;max-width:380px;border-radius:46px;padding:12px;background:#0B0D10;border:1px solid #2E333B;box-shadow:0 40px 90px -30px rgba(240,104,58,.45),inset 0 0 0 2px #22262C}
+.iphone .tela{position:relative;border-radius:36px;overflow:hidden;height:560px;display:flex;flex-direction:column;background:#EFEAE2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#111B21}
+.iphone .ilha{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#000;z-index:3}
+.wa-status{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 4px;font-size:14px;font-weight:600;background:#F6F6F6}
+.wa-status .ic{display:flex;gap:5px;align-items:center}
+.wa-head{display:flex;align-items:center;gap:10px;padding:8px 12px 10px;background:#F6F6F6;border-bottom:1px solid #E2E2E2}
+.wa-head .voltar{color:#007AFF;display:flex;align-items:center}
+.wa-av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;overflow:hidden}
+.wa-nome{flex:1;min-width:0}
+.wa-nome b{display:flex;align-items:center;gap:4px;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa-nome small{display:block;font-size:12.5px;color:#667781}
+.wa-verif{flex:none}
+.wa-head .acoes{display:flex;gap:18px;color:#007AFF}
+.wa-chat{flex:1;overflow:hidden;min-height:0;padding:12px 10px 8px;display:flex;flex-direction:column;gap:5px;
+  background-color:#EFEAE2;
+  background-image:radial-gradient(circle at 20% 30%,rgba(0,0,0,.035) 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,rgba(0,0,0,.03) 0 3px,transparent 4px),radial-gradient(circle at 40% 85%,rgba(0,0,0,.03) 0 2px,transparent 3px);
+  background-size:46px 46px,64px 64px,38px 38px}
+.wa-dia{align-self:center;background:#fff;color:#54656F;font-size:12px;padding:4px 10px;border-radius:8px;box-shadow:0 1px .5px rgba(0,0,0,.13);margin:2px 0 6px}
+.wa-cripto{align-self:center;background:#FFEECD;color:#54656F;font-size:11.5px;text-align:center;padding:6px 10px;border-radius:8px;max-width:88%;line-height:1.35;margin-bottom:6px}
+.wa-m{position:relative;max-width:82%;padding:6px 8px 4px 9px;border-radius:8px;font-size:14.5px;line-height:1.35;box-shadow:0 1px .5px rgba(0,0,0,.13);white-space:pre-line;animation:waIn .25s ease}
+.wa-m .h{float:right;margin:6px 0 -2px 10px;font-size:11px;color:#667781;display:inline-flex;align-items:center;gap:3px}
+.wa-m.ele{align-self:flex-start;background:#fff;border-top-left-radius:0}
+.wa-m.eu{align-self:flex-end;background:#D9FDD3;border-top-right-radius:0}
+.wa-m .doc{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.05);border-radius:6px;padding:8px;margin-bottom:4px}
+.wa-m .doc i{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:#E53935;border-radius:3px;padding:3px 4px}
+.wa-m .prod{display:flex;flex-direction:column;gap:6px;margin:-2px -4px 4px}
+.wa-m .prod .img{height:92px;border-radius:6px;background:linear-gradient(135deg,#FBE3D9,#F6F4EE);display:grid;place-items:center}
+.wa-m .prod b{font-size:14px}
+.wa-bots{align-self:flex-start;display:flex;flex-direction:column;gap:3px;width:82%;animation:waIn .25s ease}
+.wa-bots span{background:#fff;color:#008069;text-align:center;font-size:14.5px;font-weight:500;padding:9px;border-radius:8px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+.wa-bots span.ok{background:#E7F8EE}
+.wa-dig{align-self:flex-start;background:#fff;border-radius:8px;border-top-left-radius:0;padding:10px 12px;display:flex;gap:4px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+.wa-dig i{width:7px;height:7px;border-radius:50%;background:#8696A0;animation:waDot 1s infinite}
+.wa-dig i:nth-child(2){animation-delay:.15s}.wa-dig i:nth-child(3){animation-delay:.3s}
+@keyframes waDot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes waIn{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+.wa-input{display:flex;align-items:center;gap:8px;padding:8px 10px 18px;background:#F6F6F6;border-top:1px solid #E2E2E2}
+.wa-input .caixa{flex:1;background:#fff;border:1px solid #E2E2E2;border-radius:18px;padding:7px 12px;color:#8696A0;font-size:14.5px}
+.wa-input .mic{width:34px;height:34px;border-radius:50%;background:#00A884;display:grid;place-items:center}
+.selo-demo{position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:5;background:#F6F4EE;color:#14171C;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+.zap-rodape{font-size:13px;color:#9A9FA8;text-align:center;max-width:380px}
+.zap-rodape b{color:#F58A5E}
+@media(prefers-reduced-motion:reduce){.wa-m,.wa-bots{animation:none}.wa-dig i{animation:none}}
+
+/* ===== Maré ===== */
+.mare{background:#0B3B44;color:#E6F1EE;font-family:'Manrope','Inter',sans-serif}
+.mare .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+@media(max-width:900px){.mare .wrap{grid-template-columns:1fr}}
+.mare-logo{display:flex;align-items:center;gap:12px;font-family:'Manrope',sans-serif;font-weight:800;font-size:44px;letter-spacing:-0.03em;color:#fff}
+.mare-logo .e{position:relative}
+.mare-logo .e::before{content:"";position:absolute;left:18%;right:18%;top:-2px;height:5px;border-radius:3px;background:#F0683A;transform:rotate(-14deg)}
+.mare h2{font-family:'Manrope',sans-serif;font-weight:800;color:#fff}
+.mare .eyebrow{color:#7FCBB8}
+.mare p.sub{color:#CFE5DF;font-size:19px}
+.mare-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.mare-lista{grid-template-columns:1fr}}
+.mare-lista li{background:rgba(127,203,184,.08);border:1px solid rgba(127,203,184,.25);border-radius:16px;padding:16px 18px}
+.mare-lista b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.mare-lista span{color:#CFE5DF;font-size:14.5px}
+.mare .btn{background:#7FCBB8;border-color:#7FCBB8;color:#0B3B44}
+.mare .btn:hover{background:#A6DCCD;border-color:#A6DCCD}
+.mare .btn.ghost{background:transparent;color:#E6F1EE;border-color:#3E7A80}
+.mare .aviso{font-size:13.5px;color:#9CC5BB}
+
+/* ===== Painel interativo ===== */
+.painel-demo{background:#0F1216;border:1px solid #2E333B;border-radius:24px;overflow:hidden;box-shadow:0 40px 100px -40px rgba(240,104,58,.4)}
+.pd-abas{display:flex;gap:6px;flex-wrap:wrap;padding:14px;border-bottom:1px solid #22262C;background:#14171C}
+.pd-abas button{font:inherit;font-size:14.5px;font-weight:600;min-height:40px;padding:8px 16px;border-radius:12px;border:1px solid #2E333B;background:#1A1E24;color:#D9D5CA;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.pd-abas button[aria-selected="true"]{background:var(--cor,#F0683A);border-color:var(--cor,#F0683A);color:#14171C}
+.pd-corpo{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:520px}
+@media(max-width:860px){.pd-corpo{grid-template-columns:1fr}.pd-menu{display:none!important}}
+.pd-menu{background:#14171C;border-right:1px solid #22262C;padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+.pd-menu nav{display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.pd-menu .marca{display:flex;align-items:center;gap:10px;padding:4px 8px 16px;font-weight:700;color:#F6F4EE;font-size:15px;line-height:1.2}
+.pd-menu .marca .bola{width:32px;height:32px;border-radius:10px;background:var(--cor,#F0683A);display:grid;place-items:center;color:#14171C;font-weight:800;flex:none}
+.pd-menu a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:#9A9FA8;text-decoration:none;font-size:14.5px}
+.pd-menu a.on{background:#1F242B;color:#F6F4EE}
+.pd-main{padding:22px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.pd-topo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+.pd-topo h3{font-size:22px;color:#F6F4EE}
+.pd-topo small{display:block;color:#9A9FA8;font-size:13.5px;font-family:'Inter',sans-serif;font-weight:400;letter-spacing:0}
+.pd-per{display:flex;background:#1A1E24;border:1px solid #2E333B;border-radius:12px;padding:3px}
+.pd-per button{font:inherit;font-size:13.5px;font-weight:600;border:0;background:transparent;color:#9A9FA8;padding:7px 12px;border-radius:9px;cursor:pointer}
+.pd-per button[aria-pressed="true"]{background:#2A2F37;color:#F6F4EE}
+.pd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:1000px){.pd-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pd-kpi{background:#1A1E24;border:1px solid #2E333B;border-radius:16px;padding:16px}
+.pd-kpi span{display:block;color:#9A9FA8;font-size:13px}
+.pd-kpi b{display:block;font-family:'Space Grotesk',sans-serif;font-size:28px;color:#F6F4EE;letter-spacing:-0.02em;margin-top:4px}
+.pd-kpi em{font-style:normal;font-size:12.5px;font-weight:600;color:#7FD49B}
+.pd-grade{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+@media(max-width:1000px){.pd-grade{grid-template-columns:1fr}}
+.pd-caixa{background:#1A1E24;border:1px solid #2E333B;border-radius:16px;padding:16px;min-width:0}
+.pd-caixa h4{margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:16px;color:#F6F4EE;display:flex;justify-content:space-between;align-items:center}
+.pd-caixa h4 small{font-family:'Inter',sans-serif;font-size:12.5px;color:#9A9FA8;font-weight:500}
+.pd-linhas{display:flex;flex-direction:column;gap:8px}
+.pd-linha{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:#14171C;border:1px solid #22262C;cursor:pointer;transition:border-color .15s}
+.pd-linha:hover,.pd-linha.on{border-color:var(--cor,#F0683A)}
+.pd-linha .hora{font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F6F4EE;font-size:15px;min-width:48px}
+.pd-linha .q b{display:block;color:#F6F4EE;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pd-linha .q span{display:block;color:#9A9FA8;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.pill.v{background:rgba(127,212,155,.15);color:#7FD49B}
+.pill.a{background:rgba(245,190,80,.15);color:#F5BE50}
+.pill.l{background:rgba(240,104,58,.15);color:#F58A5E}
+.pill.c{background:rgba(127,203,184,.15);color:#7FCBB8}
+.pd-barras{display:flex;align-items:flex-end;gap:8px;height:280px;padding-top:8px}
+.pd-barras div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.pd-barras i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--cor,#F0683A),color-mix(in srgb,var(--cor,#F0683A) 30%,transparent));transition:height .6s cubic-bezier(.2,.8,.2,1)}
+.pd-barras small{font-size:11.5px;color:#9A9FA8}
+.pd-det{margin-top:12px;padding:12px;border-radius:12px;background:#14171C;border:1px dashed #3A3F48;color:#D9D5CA;font-size:14px;min-height:64px}
+.pd-det b{color:#F6F4EE}
+.pd-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:16px 22px;border-top:1px solid #22262C;background:#14171C}
+.pd-cta p{color:#D9D5CA;font-size:15px}
+.pd-cta .bts{display:flex;flex-wrap:wrap;gap:10px}
+.pd-cta .btn{min-height:46px;padding:10px 18px;font-size:15.5px}
+.pd-selo{font-size:12px;color:#9A9FA8}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><svg width="44" height="40" viewBox="0 0 240 220" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Paguro robô, símbolo da Pagguro Tech"><g stroke="#F6F4EE" stroke-width="5"><path d="M150 46V26"/><path d="M166 56l14-16h16"/><path d="M180 72l14-14h18"/><circle cx="150" cy="19" r="6"/><circle cx="203" cy="40" r="6"/><circle cx="219" cy="58" r="6"/></g><circle cx="128" cy="104" r="64" fill="#F0683A"/><path d="M118 104a10 10 0 0 1 20 0a20 20 0 0 1-40 0a30 30 0 0 1 60 0a40 40 0 0 1-80 0a50 50 0 0 1 100 0" stroke="#14171C" stroke-width="9"/><g stroke="#F6F4EE" stroke-width="10"><path d="M84 152q-26 6-38 30"/><path d="M104 164q-14 14-14 38"/><path d="M128 168q-2 18 8 36"/><path d="M152 164q8 14 24 22"/></g><g stroke="#F6F4EE" stroke-width="6"><path d="M72 84q-14-10-14-28"/><path d="M84 70q-6-12-2-26"/></g><circle cx="58" cy="48" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/><circle cx="82" cy="36" r="8" fill="#F0683A" stroke="#F6F4EE" stroke-width="5"/></svg><div>pagguro<span> tech</span></div></a>
-<nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#solucoes">Soluções</a><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Diagnóstico grátis</a></nav>
+<nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#painel">Demonstração</a><a href="#mare">Maré</a><a href="#solucoes">Soluções</a><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Diagnóstico grátis</a></nav>
 </div></header>
 
 <div class="dark">
@@ -199,17 +327,23 @@ footer a{color:#D9D5CA}
 <div class="cta"><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Pedir o Diagnóstico Parcial</a><a class="btn ghost" href="#planos">Ver os planos</a></div>
 <div class="selos"><span>Gratuito</span><span>Pelo WhatsApp</span><span>Sem compromisso</span></div>
 </div>
-<div>
-<div class="fone" role="img" aria-label="Exemplo ilustrativo de um assistente da Pagguro Tech respondendo um cliente no WhatsApp fora do horário">
-<span class="selo-ilustra">Tela ilustrativa</span>
-<div class="barra"><div class="av"><svg width="22" height="20" viewBox="0 0 240 220" fill="none" aria-hidden="true"><circle cx="128" cy="104" r="64" fill="#14171C"/><path d="M118 104a10 10 0 0 1 20 0a20 20 0 0 1-40 0a30 30 0 0 1 60 0a40 40 0 0 1-80 0" stroke="#F0683A" stroke-width="12" stroke-linecap="round"/></svg></div><div><div class="nome">Sua empresa</div><div class="on">online agora · 22:47</div></div></div>
-<div class="msgs">
-<div class="m ele">Oi! Vocês ainda atendem hoje? Queria um orçamento.<small>22:47</small></div>
-<div class="m nos">Oi! Atendo sim. Me conta o que você precisa e para quando, que eu já deixo tudo pronto para a equipe.<small>22:47</small></div>
-<div class="m ele">É para quinta, umas 30 unidades.<small>22:48</small></div>
-<div class="m nos">Anotado: 30 unidades, entrega na quinta. Amanhã cedo a equipe te manda o orçamento por aqui. 👍<small>22:48</small></div>
-<div class="m ele">Perfeito, obrigado!<small>22:48</small></div>
+<div class="zap-demo">
+<div class="zap-ctrl">
+<label for="wa-empresa">Teste com o nome da sua empresa</label>
+<input id="wa-empresa" type="text" maxlength="40" autocomplete="off" placeholder="Ex.: Clínica Exemplo">
+<div class="segs" role="group" aria-label="Escolha o tipo de negócio"><button type="button" data-seg="clinica" aria-pressed="true">Clínica · Maré</button><button type="button" data-seg="obra" aria-pressed="false">Construção</button><button type="button" data-seg="loja" aria-pressed="false">Loja</button><button type="button" data-seg="transporte" aria-pressed="false">Transporte</button></div>
 </div>
+<div class="iphone">
+<span class="selo-demo">Demonstração · dados fictícios</span>
+<div class="tela">
+<div class="ilha"></div>
+<div class="wa-status"><span>9:41</span><span class="ic"><svg width="17" height="11" viewBox="0 0 17 11" aria-hidden="true"><rect x="0" y="7" width="3" height="4" rx="1" fill="#111"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="#111"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="#111"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="#111"/></svg><svg width="25" height="12" viewBox="0 0 25 12" aria-hidden="true"><rect x=".5" y=".5" width="21" height="11" rx="3" fill="none" stroke="#111" opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="#111"/><rect x="22.5" y="4" width="1.5" height="4" rx=".7" fill="#111" opacity=".4"/></svg></span></div>
+<div class="wa-head"><span class="voltar"><svg width="12" height="20" viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="wa-av" id="wa-av"></div><div class="wa-nome"><b><span id="wa-nome">Clínica Exemplo</span><svg class="wa-verif" width="15" height="15" viewBox="0 0 24 24" aria-label="conta verificada"><path d="M12 1.5l2.6 1.9 3.2-.2 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.2L12 22.5l-2.6-1.9-3.2.2-1-3.1L2.6 15.8l1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.2z" fill="#25D366"/><path d="m7.5 12 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small id="wa-sub">conta comercial</small></div><span class="acoes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="m16 10 6-3v10l-6-3"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span></div>
+<div class="wa-chat" id="wa-chat" aria-live="polite"></div>
+<div class="wa-input"><span style="color:#007AFF;font-size:26px;line-height:1">+</span><div class="caixa">Mensagem</div><span class="mic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span></div>
+</div>
+</div>
+<p class="zap-rodape">Escolha o tipo de negócio e veja o assistente respondendo às 22h. Na clínica, quem atende é a <b>Maré</b>, o assistente da Pagguro Tech para consultórios.</p>
 </div>
 </div>
 </div>
@@ -229,6 +363,45 @@ footer a{color:#D9D5CA}
 <div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><h3>Produtos digitais e físicos</h3><p class="muted">Da ideia ao lançamento: apps, plataformas, cursos e produtos físicos, com desenho, construção e divulgação.</p><div class="tags"><span>Apps e plataformas</span><span>Infoprodutos</span><span>Produtos físicos</span></div></div>
 <div class="serv grande"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 2.7-5 6-5s6 2 6 5M10 20c0-3 2.7-5 6-5s6 2 6 5"/></svg></div><h3>Alocação de squad</h3><p class="muted">Um time da Pagguro Tech dentro da sua empresa: desenvolvimento, dados, design e conteúdo integrados às suas prioridades.</p><div class="tags"><span>Desenvolvimento</span><span>Dados</span><span>Design e conteúdo</span></div></div>
 </div>
+</div></section>
+
+<section id="painel" class="dark"><div class="wrap">
+<div class="head"><p class="eyebrow">Veja funcionando</p><h2>Um painel de gestão com a cara do seu negócio</h2><p class="muted">Escolha o segmento, troque o período e toque nas linhas. É assim que a sua equipe vê, num lugar só, tudo o que chegou pelo WhatsApp.</p></div>
+<div class="painel-demo" id="painel-demo">
+<div class="pd-abas" role="tablist" aria-label="Segmento do painel"><button type="button" role="tab" data-pseg="clinica" aria-selected="true">🩺 Clínica · Maré</button><button type="button" role="tab" data-pseg="obra" aria-selected="false">🏗️ Engenharia e construção</button><button type="button" role="tab" data-pseg="loja" aria-selected="false">🛒 Loja e revenda</button><button type="button" role="tab" data-pseg="transporte" aria-selected="false">🚚 Transporte</button></div>
+<div class="pd-corpo">
+<aside class="pd-menu"><div class="marca"><span class="bola" id="pd-bola">C</span><span id="pd-marca">Clínica Exemplo</span></div><nav id="pd-menu-itens" aria-label="Menu do painel de demonstração"></nav></aside>
+<div class="pd-main">
+<div class="pd-topo"><h3><span id="pd-titulo">Agenda de hoje</span><small>Atualizado agora · dados fictícios</small></h3><div class="pd-per" role="group" aria-label="Período"><button type="button" data-per="0" aria-pressed="true">Hoje</button><button type="button" data-per="1" aria-pressed="false">Semana</button><button type="button" data-per="2" aria-pressed="false">Mês</button></div></div>
+<div class="pd-kpis" id="pd-kpis"></div>
+<div class="pd-grade">
+<div class="pd-caixa"><h4>Movimento <small>toque para ver o detalhe</small></h4><div class="pd-linhas" id="pd-lista"></div><div class="pd-det" id="pd-det" aria-live="polite"></div></div>
+<div class="pd-caixa"><h4><span id="pd-graf-tit">Na semana</span></h4><div class="pd-barras" id="pd-barras"></div></div>
+</div>
+</div>
+</div>
+<div class="pd-cta"><p>Gostou? A gente monta esse painel com os seus dados.</p><div class="bts" id="pd-bts"></div></div>
+</div>
+<p class="pd-selo" style="margin-top:12px">Demonstração com dados fictícios. Cada painel é feito sob medida para a rotina da sua equipe.</p>
+</div></section>
+
+<section id="mare" class="mare"><div class="wrap">
+<div style="display:flex;flex-direction:column;gap:20px">
+<div class="mare-logo"><svg width="64" height="64" viewBox="0 0 120 120" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="80" cy="34" r="13" fill="#F0683A"/><path d="M14 66c11-11 22-11 33 0s22 11 33 0 22-11 33 0" stroke="#7FCBB8" stroke-width="10"/><path d="M14 92c11-11 22-11 33 0s22 11 33 0 22-11 33 0" stroke="#E6F1EE" stroke-width="10"/></svg><span>mar<span class="e">e</span></span></div>
+<p class="eyebrow">Produto Pagguro Tech para consultórios e clínicas</p>
+<h2>A agenda da sua clínica no ritmo certo, até de madrugada</h2>
+<p class="sub">A Maré atende pelo WhatsApp com o nome da sua clínica: marca, confirma, lembra e remarca consultas, e entrega tudo organizado no painel da recepção.</p>
+<div class="cta"><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20Mar%C3%A9%20para%20a%20minha%20cl%C3%ADnica.">Quero a Maré na minha clínica</a><a class="btn ghost" href="#painel">Ver o painel</a></div>
+<p class="aviso">A Maré não avalia, não indica tratamento, não passa orçamento clínico e não trata urgência: isso fica sempre com a equipe.</p>
+</div>
+<ul class="mare-lista">
+<li><b>Agenda sozinha</b><span>O paciente escolhe unidade e horário em botões, a qualquer hora.</span></li>
+<li><b>Confirma e lembra</b><span>Um dia antes e uma hora antes, com resposta em um toque.</span></li>
+<li><b>Remarca sem atrito</b><span>Desmarcou? A vaga volta para a agenda na hora.</span></li>
+<li><b>Pergunta de saúde vai para a equipe</b><span>Vira pendência no painel até alguém responder.</span></li>
+<li><b>Com a cara da sua clínica</b><span>Nome, unidades e jeito de falar da sua equipe.</span></li>
+<li><b>Painel da recepção</b><span>Agenda, confirmações, pendências e financeiro num lugar só.</span></li>
+</ul>
 </div></section>
 
 <section id="dores" style="padding-top:0"><div class="wrap">
@@ -353,5 +526,227 @@ footer a{color:#D9D5CA}
 </main>
 
 <a class="zap-flutuante" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." aria-label="Falar com a Pagguro Tech no WhatsApp" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg></a>
+<script>
+
+// Demonstrações da landing: réplica do WhatsApp (Maré e outros segmentos) e painel de gestão.
+// Tudo é fictício. O nome digitado pelo visitante entra só como texto (textContent), nunca como HTML.
+(function () {
+  const ZAP = 'https://wa.me/556190003983?text=';
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const SEG = {
+    clinica: {
+      rotulo: 'Clínica · Maré', padrao: 'Clínica Exemplo', cor: '#0E6B5C', av: 'mare',
+      sub: 'assistente Maré',
+      chat: [
+        ['dia', 'Hoje'],
+        ['eu', 'Oi, boa noite! Queria marcar uma consulta', '22:41'],
+        ['ele', 'Olá! Sou a Maré, assistente da {n} 😊\nEm qual unidade fica melhor para você?', '22:41'],
+        ['bots', ['Unidade Centro', 'Unidade Sul'], 0],
+        ['ele', 'Tenho estes horários na Unidade Centro:\n• Qua, 09:00\n• Qui, 15:30\nAlgum serve?', '22:41'],
+        ['eu', 'Só consigo depois das 17h 😕', '22:42'],
+        ['ele', 'Sem problema! Separei dois depois das 17h:', '22:42'],
+        ['bots', ['Qua, 17:30', 'Sex, 18:00'], 1],
+        ['ele', 'Pronto, está marcado ✅\nSexta às 18:00, Unidade Centro.\nTe lembro um dia antes e uma hora antes.', '22:42'],
+      ],
+    },
+    obra: {
+      rotulo: 'Engenharia e construção', padrao: 'Construtora Exemplo', cor: '#F0683A', av: 'letra',
+      sub: 'conta comercial',
+      chat: [
+        ['dia', 'Hoje'],
+        ['eu', 'Boa noite! Preciso de orçamento para uma reforma', '21:15'],
+        ['ele', 'Olá! Aqui é a assistente da {n} 👷\nÉ obra residencial ou comercial?', '21:15'],
+        ['bots', ['Residencial', 'Comercial'], 0],
+        ['ele', 'Qual a metragem aproximada e a cidade da obra?', '21:15'],
+        ['eu', 'Uns 120 m², em Goiânia', '21:16'],
+        ['ele', 'Perfeito. Se tiver a planta ou fotos, pode mandar por aqui 📎', '21:16'],
+        ['doc', 'planta-apartamento.pdf', '21:17'],
+        ['ele', 'Recebido! Seu pedido já está com o engenheiro, com metragem, cidade e planta.\nQual o melhor dia para a visita técnica?', '21:17'],
+        ['bots', ['Amanhã de manhã', 'Quinta à tarde'], 0],
+      ],
+    },
+    loja: {
+      rotulo: 'Loja e revenda', padrao: 'Loja Exemplo', cor: '#F5BE50', av: 'letra',
+      sub: 'catálogo no WhatsApp',
+      chat: [
+        ['dia', 'Hoje'],
+        ['eu', 'Oi! Vocês têm a furadeira de impacto 700W?', '19:48'],
+        ['ele', 'Oi! Temos sim na {n} 🙌', '19:48'],
+        ['prod', 'Furadeira de impacto 700W', 'Em estoque · retirada hoje ou entrega', '19:48'],
+        ['bots', ['Comprar agora', 'Falar com vendedor'], 0],
+        ['ele', 'Ótimo! Prefere retirar na loja ou receber em casa?', '19:49'],
+        ['bots', ['Retirar na loja', 'Receber em casa'], 1],
+        ['ele', 'Anotado ✅ Já mandei o link de pagamento e o vendedor confirma a entrega por aqui.', '19:49'],
+      ],
+    },
+    transporte: {
+      rotulo: 'Transporte', padrao: 'Transportadora Exemplo', cor: '#7FCBB8', av: 'letra',
+      sub: 'cotação e rastreio',
+      chat: [
+        ['dia', 'Hoje'],
+        ['eu', 'Boa tarde, quero cotar um frete', '16:05'],
+        ['ele', 'Boa tarde! Assistente da {n} 🚚\nQual a origem e o destino?', '16:05'],
+        ['eu', 'De Guarulhos para Barreiras (BA)', '16:06'],
+        ['ele', 'E o peso e as medidas da carga?', '16:06'],
+        ['eu', '1.200 kg, 6 volumes', '16:06'],
+        ['ele', 'Pronto! Sua cotação já está com o comercial, com origem, destino, peso e volumes. A resposta chega por aqui.', '16:07'],
+        ['bots', ['Rastrear outra carga', 'Falar com atendente'], 0],
+      ],
+    },
+  };
+
+  /* ---------- WhatsApp ---------- */
+  const chat = $('#wa-chat'), nomeEl = $('#wa-nome'), subEl = $('#wa-sub'), avEl = $('#wa-av'), inp = $('#wa-empresa');
+  if (!chat) return;
+  let seg = 'clinica', rodada = 0;
+  const nome = () => (inp.value.trim().slice(0, 40) || SEG[seg].padrao);
+  const troca = (t) => t.replace(/\{n\}/g, nome());
+
+  function avatar() {
+    avEl.replaceChildren();
+    if (SEG[seg].av === 'mare') {
+      avEl.style.background = '#0B3B44';
+      avEl.innerHTML = '<svg width="26" height="26" viewBox="0 0 120 120" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="80" cy="34" r="13" fill="#F0683A"/><path d="M14 66c11-11 22-11 33 0s22 11 33 0 22-11 33 0" stroke="#7FCBB8" stroke-width="12"/><path d="M14 92c11-11 22-11 33 0s22 11 33 0 22-11 33 0" stroke="#E6F1EE" stroke-width="12"/></svg>';
+    } else {
+      avEl.style.background = SEG[seg].cor;
+      const l = el('span', '', nome().charAt(0).toUpperCase());
+      l.style.cssText = 'font-weight:700;color:#14171C;font-size:17px';
+      avEl.append(l);
+    }
+  }
+  function cabecalho() { nomeEl.textContent = nome(); subEl.textContent = SEG[seg].sub; avatar(); }
+
+  const ticks = '<svg width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.1.6 5.3 7.9 2.7 5.4l-1 1 3.7 3.5L12.2 1.5zM14.8.6 9 7.9l-.6-.6-1 1 1.7 1.6L15.9 1.5z" fill="#53BDEB"/></svg>';
+  function msg(lado, texto, hora) {
+    const m = el('div', 'wa-m ' + lado);
+    m.append(document.createTextNode(troca(texto)));
+    const h = el('span', 'h', hora); if (lado === 'eu') h.insertAdjacentHTML('beforeend', ticks);
+    m.append(h); return m;
+  }
+  function item(p) {
+    const [t] = p;
+    if (t === 'dia') { const d = el('div', 'wa-dia', p[1]); return d; }
+    if (t === 'eu' || t === 'ele') return msg(t, p[1], p[2]);
+    if (t === 'bots') {
+      const b = el('div', 'wa-bots');
+      p[1].forEach((x, i) => b.append(el('span', i === p[2] ? 'ok' : '', (i === p[2] ? '✓ ' : '') + x)));
+      return b;
+    }
+    if (t === 'doc') {
+      const m = el('div', 'wa-m eu'); const d = el('div', 'doc'); d.append(el('i', '', 'PDF'), el('span', '', p[1]));
+      m.append(d); const h = el('span', 'h', p[2]); h.insertAdjacentHTML('beforeend', ticks); m.append(h); return m;
+    }
+    if (t === 'prod') {
+      const m = el('div', 'wa-m ele'); const pr = el('div', 'prod');
+      const img = el('div', 'img'); img.innerHTML = '<svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h11l2 3h5v3h-5l-2 3H8l-1-3H3z"/><path d="M8 18v3"/></svg>';
+      pr.append(img, el('b', '', p[1]), el('span', '', p[2])); m.append(pr, el('span', 'h', p[3])); return m;
+    }
+  }
+  const espera = (ms) => new Promise((r) => setTimeout(r, reduz ? 0 : ms));
+  async function tocar() {
+    const minha = ++rodada;
+    chat.replaceChildren(el('div', 'wa-cripto', '🔒 As mensagens são protegidas com a criptografia de ponta a ponta. Conversa de demonstração.'));
+    cabecalho();
+    for (const p of SEG[seg].chat) {
+      if (minha !== rodada) return;
+      if (p[0] === 'ele' || p[0] === 'prod') {
+        const d = el('div', 'wa-dig'); d.append(el('i'), el('i'), el('i')); chat.append(d); limitar();
+        await espera(900); if (minha !== rodada) return; d.remove();
+      }
+      chat.append(item(p)); limitar();
+      await espera(p[0] === 'eu' ? 1100 : 700);
+    }
+    await espera(6000); if (minha === rodada) tocar();
+  }
+  // Mantém só o que cabe na tela, como uma conversa que rola.
+  function limitar() { chat.scrollTo({ top: chat.scrollHeight, behavior: reduz ? 'auto' : 'smooth' }); }
+
+  document.querySelectorAll('[data-seg]').forEach((b) => b.addEventListener('click', () => {
+    seg = b.dataset.seg;
+    document.querySelectorAll('[data-seg]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    inp.placeholder = 'Ex.: ' + SEG[seg].padrao;
+    tocar();
+  }));
+  let tempo; inp.addEventListener('input', () => { cabecalho(); clearTimeout(tempo); tempo = setTimeout(tocar, 700); pdNome(); });
+  tocar();
+
+  /* ---------- Painel ---------- */
+  const PD = {
+    clinica: {
+      cor: '#7FCBB8', titulo: 'Agenda de hoje', menu: ['Início', 'Agenda', 'Pacientes', 'Pendências', 'Financeiro'],
+      kpis: [['Consultas', [14, 82, 340]], ['Confirmadas pela Maré', ['92%', '90%', '91%']], ['Pendências abertas', [2, 5, 9]], ['Faltas evitadas', [3, 17, 61]]],
+      lista: [['09:00', 'Marina S.', 'Retorno · Unidade Centro', 'Confirmada', 'v'], ['10:30', 'Rafael T.', 'Primeira consulta', 'Confirmada', 'v'], ['14:00', 'Carla M.', 'Pacote 5 sessões · 3ª', 'Aguardando', 'a'], ['16:30', 'João P.', 'Remarcou pela Maré', 'Remarcada', 'c'], ['18:00', 'Beatriz L.', 'Marcou às 22:42 pelo WhatsApp', 'Nova', 'l']],
+      barras: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'], valores: [11, 14, 9, 16, 14, 6], grafico: 'Consultas na semana',
+      cta: [['Agendar uma demonstração da Maré', 'Quero agendar uma demonstração da Maré para a minha clínica.'], ['Cotar', 'Quero cotar a Maré para a minha clínica.'], ['Falar agora', 'Quero falar agora sobre a Maré.']],
+    },
+    obra: {
+      cor: '#F0683A', titulo: 'Obras e orçamentos', menu: ['Início', 'Obras', 'Orçamentos', 'Visitas técnicas', 'Compras'],
+      kpis: [['Orçamentos pedidos', [6, 31, 118]], ['Visitas agendadas', [3, 12, 44]], ['Obras em andamento', [8, 8, 9]], ['Medições pendentes', [2, 4, 7]]],
+      lista: [['08:00', 'Reforma apto 120 m²', 'Goiânia · planta recebida', 'Visita', 'c'], ['09:30', 'Galpão 800 m²', 'Aparecida · etapa estrutura', 'No prazo', 'v'], ['11:00', 'Fachada comercial', 'Centro · aguarda material', 'Atenção', 'a'], ['14:00', 'Casa térrea', 'Orçamento enviado ontem', 'Proposta', 'l'], ['16:00', 'Laje e cobertura', 'Medição da 3ª etapa', 'Medição', 'c']],
+      barras: ['Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'], valores: [62, 70, 58, 81, 76, 88], grafico: 'Avanço físico médio (%)',
+      cta: [['Cotar um painel para minha obra', 'Quero cotar um painel de gestão de obras.'], ['Comprar', 'Quero contratar o painel de obras da Pagguro Tech.'], ['Falar agora', 'Quero falar agora sobre gestão de obras.']],
+    },
+    loja: {
+      cor: '#F5BE50', titulo: 'Pedidos do dia', menu: ['Início', 'Pedidos', 'Catálogo', 'Estoque', 'Clientes'],
+      kpis: [['Pedidos pelo WhatsApp', [23, 148, 610]], ['Respondidos fora do horário', [7, 39, 152]], ['Itens com estoque baixo', [4, 4, 6]], ['Ticket médio', ['R$ 186', 'R$ 172', 'R$ 179']]],
+      lista: [['19:49', 'Furadeira de impacto 700W', 'Receber em casa · pago', 'Pago', 'v'], ['18:12', 'Kit pintura 18 L', 'Retirar na loja', 'Separar', 'a'], ['16:40', '3 sacos de cimento', 'Aguardando pagamento', 'Pendente', 'l'], ['15:05', 'Torneira gourmet', 'Vendedor confirmou', 'Enviado', 'c'], ['11:30', 'Escada 7 degraus', 'Retirada feita', 'Entregue', 'v']],
+      barras: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'], valores: [18, 22, 19, 27, 31, 24], grafico: 'Pedidos na semana',
+      cta: [['Comprar meu catálogo no WhatsApp', 'Quero contratar o catálogo com pedidos pelo WhatsApp.'], ['Cotar', 'Quero cotar o catálogo e o painel de pedidos.'], ['Falar agora', 'Quero falar agora sobre vendas pelo WhatsApp.']],
+    },
+    transporte: {
+      cor: '#7FCBB8', titulo: 'Cotações e cargas', menu: ['Início', 'Cotações', 'Cargas', 'Canhotos', 'Clientes'],
+      kpis: [['Cotações recebidas', [12, 64, 251]], ['Respondidas em até 1 h', ['83%', '79%', '81%']], ['Cargas em trânsito', [37, 37, 41]], ['Canhotos digitalizados', [29, 162, 655]]],
+      lista: [['16:07', 'Guarulhos → Barreiras', '1.200 kg · 6 volumes', 'Cotar', 'l'], ['15:20', 'Goiânia → Brasília', 'Em trânsito · previsão 18h', 'Em rota', 'c'], ['13:10', 'Luís Eduardo → Salvador', 'Canhoto recebido', 'Entregue', 'v'], ['11:45', 'Campinas → Uberlândia', 'Aguarda coleta', 'Coleta', 'a'], ['09:30', 'Anápolis → Palmas', 'Cliente consultou status', 'Em rota', 'c']],
+      barras: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'], valores: [9, 13, 12, 15, 12, 3], grafico: 'Cotações por dia',
+      cta: [['Cotar meu painel de cargas', 'Quero cotar um painel de cotações e cargas.'], ['Comprar', 'Quero contratar o painel de cargas da Pagguro Tech.'], ['Falar agora', 'Quero falar agora sobre cotação e rastreio de cargas.']],
+    },
+  };
+  const NOMES_PD = { clinica: 'Clínica Exemplo', obra: 'Construtora Exemplo', loja: 'Loja Exemplo', transporte: 'Transportadora Exemplo' };
+  let pseg = 'clinica', per = 0;
+  const pd = $('#painel-demo');
+  if (!pd) return;
+  function pdNome() {
+    const n = inp.value.trim().slice(0, 40) || NOMES_PD[pseg];
+    $('#pd-marca').textContent = n; $('#pd-bola').textContent = n.charAt(0).toUpperCase();
+  }
+  function pdDesenhar() {
+    const d = PD[pseg];
+    pd.style.setProperty('--cor', d.cor);
+    pdNome();
+    $('#pd-titulo').textContent = d.titulo;
+    const menu = $('#pd-menu-itens'); menu.replaceChildren();
+    d.menu.forEach((m, i) => { const a = el('a', i === 0 ? 'on' : '', m); a.href = '#planos'; a.addEventListener('click', (e) => e.preventDefault()); menu.append(a); });
+    const k = $('#pd-kpis'); k.replaceChildren();
+    d.kpis.forEach(([r, v]) => { const c = el('div', 'pd-kpi'); c.append(el('span', '', r), el('b', '', String(v[per]))); k.append(c); });
+    const l = $('#pd-lista'); l.replaceChildren();
+    d.lista.forEach(([h, q, s, st, cls], i) => {
+      const li = el('div', 'pd-linha'); li.tabIndex = 0; li.setAttribute('role', 'button');
+      const qq = el('div', 'q'); qq.append(el('b', '', q), el('span', '', s));
+      li.append(el('span', 'hora', h), qq, el('span', 'pill ' + cls, st));
+      const abrir = () => { l.querySelectorAll('.pd-linha').forEach((x) => x.classList.remove('on')); li.classList.add('on');
+        const det = $('#pd-det'); det.replaceChildren(el('b', '', q + ' · ' + st), document.createElement('br'), document.createTextNode(s + '. Tudo o que chegou pelo WhatsApp já aparece aqui, sem ninguém digitar de novo.')); };
+      li.addEventListener('click', abrir); li.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); } });
+      l.append(li); if (i === 0) abrir();
+    });
+    $('#pd-graf-tit').textContent = d.grafico;
+    const b = $('#pd-barras'); b.replaceChildren(); const max = Math.max(...d.valores);
+    d.barras.forEach((x, i) => { const c = el('div'); const bar = el('i'); bar.style.height = '0%'; c.append(bar, el('small', '', x)); b.append(c);
+      requestAnimationFrame(() => requestAnimationFrame(() => { bar.style.height = Math.round(d.valores[i] / max * 100) + '%'; })); });
+    const cta = $('#pd-bts'); cta.replaceChildren();
+    d.cta.forEach(([t, txt], i) => { const a = el('a', 'btn' + (i ? ' ghost' : ''), t); a.href = ZAP + encodeURIComponent('Olá! ' + txt); a.target = '_blank'; a.rel = 'noopener'; cta.append(a); });
+  }
+  document.querySelectorAll('[data-pseg]').forEach((b) => b.addEventListener('click', () => {
+    pseg = b.dataset.pseg; document.querySelectorAll('[data-pseg]').forEach((x) => x.setAttribute('aria-selected', String(x === b))); pdDesenhar();
+  }));
+  document.querySelectorAll('[data-per]').forEach((b) => b.addEventListener('click', () => {
+    per = +b.dataset.per; document.querySelectorAll('[data-per]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); pdDesenhar();
+  }));
+  pdDesenhar();
+})();
+
+</script>
 </body>
 </html>
