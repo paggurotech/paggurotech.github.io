@@ -322,6 +322,42 @@ footer a{color:#D9D5CA}
 .faixa72 li{background:#14171C;color:#F6F4EE;font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px}
 .faixa72 .btn{background:#14171C;border-color:#14171C;color:#F6F4EE}
 .faixa72 .btn:hover{background:#262A31;border-color:#262A31}
+
+/* painel claro */
+#painel{background:#F6F4EE;color:#16181D}
+#painel .muted{color:#4A4E57}
+#painel .eyebrow{color:#B8431B}
+#painel .pd-selo{color:#6B6F78}
+.painel-demo{background:#FFFFFF;border-color:#E3DED2;box-shadow:0 40px 90px -45px rgba(20,23,28,.35)}
+.pd-abas{background:#FFFFFF;border-bottom-color:#EEEAE1}
+.pd-abas button{background:#F6F4EE;border-color:#E3DED2;color:#4A4E57}
+.pd-abas button[aria-selected="true"]{color:#14171C}
+.pd-menu{background:#FBFAF7;border-right-color:#EEEAE1}
+.pd-menu .marca{color:#16181D}
+.pd-menu a{color:#6B6F78}
+.pd-menu a.on{background:#FFFFFF;color:#16181D;box-shadow:0 1px 0 #E3DED2,0 0 0 1px #EEEAE1}
+.pd-topo h3{color:#16181D}
+.pd-topo small{color:#6B6F78}
+.pd-per{background:#F6F4EE;border-color:#E3DED2}
+.pd-per button{color:#6B6F78}
+.pd-per button[aria-pressed="true"]{background:#FFFFFF;color:#16181D;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.pd-kpi,.pd-caixa{background:#FFFFFF;border-color:#EEEAE1;box-shadow:0 1px 2px rgba(20,23,28,.04)}
+.pd-kpi span{color:#6B6F78}
+.pd-kpi b,.pd-caixa h4{color:#16181D}
+.pd-caixa h4 small{color:#6B6F78}
+.pd-linha{background:#FBFAF7;border-color:#EEEAE1}
+.pd-linha .hora,.pd-linha .q b{color:#16181D}
+.pd-linha .q span{color:#6B6F78}
+.pill.v{background:#E4F5EA;color:#1F7A44}
+.pill.a{background:#FDF1D8;color:#8A5A00}
+.pill.l{background:#FBE3D9;color:#B8431B}
+.pill.c{background:#DFF1EC;color:#0E6B5C}
+.pd-barras small{color:#6B6F78}
+.pd-det{background:#FBFAF7;border-color:#E3DED2;color:#4A4E57}
+.pd-det b{color:#16181D}
+.pd-cta{background:#FBFAF7;border-top-color:#EEEAE1}
+.pd-cta p{color:#4A4E57}
+.pd-cta .btn.ghost{color:#16181D;border-color:#C9C3B6}
 </style>
 </head>
 <body>
@@ -384,10 +420,10 @@ footer a{color:#D9D5CA}
 </div>
 </div></section>
 
-<section id="painel" class="dark"><div class="wrap">
+<section id="painel" style="border-top:1px solid #E3DED2"><div class="wrap">
 <div class="head"><p class="eyebrow">Veja funcionando</p><h2>Um painel de gestão com a cara do seu negócio</h2><p class="muted">Escolha o segmento, troque o período e toque nas linhas. É assim que a sua equipe vê, num lugar só, tudo o que chegou pelo WhatsApp.</p></div>
 <div class="painel-demo" id="painel-demo">
-<div class="pd-abas" role="tablist" aria-label="Segmento do painel"><button type="button" role="tab" data-pseg="clinica" aria-selected="true">🩺 Clínica · Maré</button><button type="button" role="tab" data-pseg="obra" aria-selected="false">🏗️ Engenharia e construção</button><button type="button" role="tab" data-pseg="loja" aria-selected="false">🛒 Loja e revenda</button><button type="button" role="tab" data-pseg="transporte" aria-selected="false">🚚 Transporte</button></div>
+<div class="pd-abas" role="tablist" aria-label="Segmento do painel"><button type="button" role="tab" data-pseg="clinica" aria-selected="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Clínica · Maré</button><button type="button" role="tab" data-pseg="obra" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg>Engenharia e construção</button><button type="button" role="tab" data-pseg="loja" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.5 11h11L21 8H6.5"/></svg>Loja e revenda</button><button type="button" role="tab" data-pseg="transporte" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Transporte</button></div>
 <div class="pd-corpo">
 <aside class="pd-menu"><div class="marca"><span class="bola" id="pd-bola">C</span><span id="pd-marca">Clínica Exemplo</span></div><nav id="pd-menu-itens" aria-label="Menu do painel de demonstração"></nav></aside>
 <div class="pd-main">
@@ -562,13 +598,13 @@ footer a{color:#D9D5CA}
       chat: [
         ['dia', 'Hoje'],
         ['eu', 'Oi, boa noite! Queria marcar uma consulta', '22:41'],
-        ['ele', 'Olá! Sou a Maré, assistente da {n} 😊\nEm qual unidade fica melhor para você?', '22:41'],
+        ['ele', 'Olá! Sou a Maré, assistente da {n}.\nEm qual unidade fica melhor para você?', '22:41'],
         ['bots', ['Unidade Centro', 'Unidade Sul'], 0],
         ['ele', 'Tenho estes horários na Unidade Centro:\n• Qua, 09:00\n• Qui, 15:30\nAlgum serve?', '22:41'],
-        ['eu', 'Só consigo depois das 17h 😕', '22:42'],
+        ['eu', 'Só consigo depois das 17h', '22:42'],
         ['ele', 'Sem problema! Separei dois depois das 17h:', '22:42'],
         ['bots', ['Qua, 17:30', 'Sex, 18:00'], 1],
-        ['ele', 'Pronto, está marcado ✅\nSexta às 18:00, Unidade Centro.\nTe lembro um dia antes e uma hora antes.', '22:42'],
+        ['ele', 'Pronto, está marcado.\nSexta às 18:00, Unidade Centro.\nTe lembro um dia antes e uma hora antes.', '22:42'],
       ],
     },
     obra: {
@@ -577,11 +613,11 @@ footer a{color:#D9D5CA}
       chat: [
         ['dia', 'Hoje'],
         ['eu', 'Boa noite! Preciso de orçamento para uma reforma', '21:15'],
-        ['ele', 'Olá! Aqui é a assistente da {n} 👷\nÉ obra residencial ou comercial?', '21:15'],
+        ['ele', 'Olá! Aqui é a assistente da {n}.\nÉ obra residencial ou comercial?', '21:15'],
         ['bots', ['Residencial', 'Comercial'], 0],
         ['ele', 'Qual a metragem aproximada e a cidade da obra?', '21:15'],
         ['eu', 'Uns 120 m², em Goiânia', '21:16'],
-        ['ele', 'Perfeito. Se tiver a planta ou fotos, pode mandar por aqui 📎', '21:16'],
+        ['ele', 'Perfeito. Se tiver a planta ou fotos, pode mandar por aqui.', '21:16'],
         ['doc', 'planta-apartamento.pdf', '21:17'],
         ['ele', 'Recebido! Seu pedido já está com o engenheiro, com metragem, cidade e planta.\nQual o melhor dia para a visita técnica?', '21:17'],
         ['bots', ['Amanhã de manhã', 'Quinta à tarde'], 0],
@@ -593,12 +629,12 @@ footer a{color:#D9D5CA}
       chat: [
         ['dia', 'Hoje'],
         ['eu', 'Oi! Vocês têm a furadeira de impacto 700W?', '19:48'],
-        ['ele', 'Oi! Temos sim na {n} 🙌', '19:48'],
+        ['ele', 'Oi! Temos sim na {n}.', '19:48'],
         ['prod', 'Furadeira de impacto 700W', 'Em estoque · retirada hoje ou entrega', '19:48'],
         ['bots', ['Comprar agora', 'Falar com vendedor'], 0],
         ['ele', 'Ótimo! Prefere retirar na loja ou receber em casa?', '19:49'],
         ['bots', ['Retirar na loja', 'Receber em casa'], 1],
-        ['ele', 'Anotado ✅ Já mandei o link de pagamento e o vendedor confirma a entrega por aqui.', '19:49'],
+        ['ele', 'Anotado. Já mandei o link de pagamento e o vendedor confirma a entrega por aqui.', '19:49'],
       ],
     },
     transporte: {
@@ -607,7 +643,7 @@ footer a{color:#D9D5CA}
       chat: [
         ['dia', 'Hoje'],
         ['eu', 'Boa tarde, quero cotar um frete', '16:05'],
-        ['ele', 'Boa tarde! Assistente da {n} 🚚\nQual a origem e o destino?', '16:05'],
+        ['ele', 'Boa tarde! Assistente da {n}.\nQual a origem e o destino?', '16:05'],
         ['eu', 'De Guarulhos para Barreiras (BA)', '16:06'],
         ['ele', 'E o peso e as medidas da carga?', '16:06'],
         ['eu', '1.200 kg, 6 volumes', '16:06'],
@@ -651,7 +687,7 @@ footer a{color:#D9D5CA}
     if (t === 'eu' || t === 'ele') return msg(t, p[1], p[2]);
     if (t === 'bots') {
       const b = el('div', 'wa-bots');
-      p[1].forEach((x, i) => b.append(el('span', i === p[2] ? 'ok' : '', (i === p[2] ? '✓ ' : '') + x)));
+      p[1].forEach((x, i) => { const sp = el('span', i === p[2] ? 'ok' : '', x); if (i === p[2]) sp.insertAdjacentHTML('afterbegin', '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:6px"><path d="M5 12l5 5L20 7"/></svg>'); b.append(sp); });
       return b;
     }
     if (t === 'doc') {
@@ -667,7 +703,7 @@ footer a{color:#D9D5CA}
   const espera = (ms) => new Promise((r) => setTimeout(r, reduz ? 0 : ms));
   async function tocar() {
     const minha = ++rodada;
-    chat.replaceChildren(el('div', 'wa-cripto', '🔒 As mensagens são protegidas com a criptografia de ponta a ponta. Conversa de demonstração.'));
+    const cr = el('div', 'wa-cripto', 'As mensagens são protegidas com a criptografia de ponta a ponta. Conversa de demonstração.'); cr.insertAdjacentHTML('afterbegin', '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'); chat.replaceChildren(cr);
     cabecalho();
     for (const p of SEG[seg].chat) {
       if (minha !== rodada) return;
