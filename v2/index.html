@@ -716,6 +716,10 @@ footer a{color:#D9D5CA}
     }
   }
   const espera = (ms) => new Promise((r) => setTimeout(r, reduz ? 0 : ms));
+  // Só anda enquanto o celular está na tela.
+  let naTela = true, acorda = null;
+  const visivel = () => naTela ? Promise.resolve() : new Promise((r) => { acorda = r; });
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => { naTela = es[0].isIntersecting; if (naTela && acorda) { const f = acorda; acorda = null; f(); } }, { threshold: 0.25 }).observe(chat);
   async function tocar() {
     const minha = ++rodada;
     const cr = el('div', 'wa-cripto', 'As mensagens são protegidas com a criptografia de ponta a ponta. Conversa de demonstração.'); cr.insertAdjacentHTML('afterbegin', '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="vertical-align:-1px;margin-right:4px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'); chat.replaceChildren(cr);
@@ -724,15 +728,18 @@ footer a{color:#D9D5CA}
       if (minha !== rodada) return;
       if (p[0] === 'ele' || p[0] === 'prod') {
         const d = el('div', 'wa-dig'); d.append(el('i'), el('i'), el('i')); chat.append(d); limitar();
-        await espera(900); if (minha !== rodada) return; d.remove();
+        const tam = (p[1] && typeof p[1] === 'string') ? p[1].length : 40;
+        await espera(Math.min(2600, 1200 + tam * 18)); if (minha !== rodada) return; d.remove();
       }
       chat.append(item(p)); limitar();
-      await espera(p[0] === 'eu' ? 1100 : 700);
+      const tx = (typeof p[1] === 'string') ? p[1].length : 30;
+      await espera((p[0] === 'eu' ? 1800 : 1400) + Math.min(1800, tx * 22));
+      await visivel(); if (minha !== rodada) return;
     }
-    await espera(6000); if (minha === rodada) tocar();
+    await espera(9000); await visivel(); if (minha === rodada) tocar();
   }
   // Mantém só o que cabe na tela, como uma conversa que rola.
-  function limitar() { chat.scrollTo({ top: chat.scrollHeight, behavior: reduz ? 'auto' : 'smooth' }); }
+  function limitar() { chat.scrollTo({ top: chat.scrollHeight, behavior: 'auto' }); }
 
   document.querySelectorAll('[data-seg]').forEach((b) => b.addEventListener('click', () => {
     seg = b.dataset.seg;
