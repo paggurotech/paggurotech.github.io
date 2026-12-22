@@ -358,6 +358,20 @@ footer a{color:#D9D5CA}
 .pd-cta{background:#FBFAF7;border-top-color:#EEEAE1}
 .pd-cta p{color:#4A4E57}
 .pd-cta .btn.ghost{color:#16181D;border-color:#C9C3B6}
+
+/* celular: mesmo layout do computador, reduzido para caber */
+@media(max-width:860px){
+.pd-escala{position:relative;overflow:hidden}
+.pd-escala>.painel-demo{width:900px;transform-origin:0 0;transform:scale(var(--k,1))}
+.painel-demo .pd-corpo{grid-template-columns:200px minmax(0,1fr)}
+.painel-demo .pd-menu{display:flex!important}
+.painel-demo .pd-menu nav a{display:flex}
+.painel-demo .pd-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+.painel-demo .pd-grade{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.pd-dica{display:block!important}
+.zap-flutuante{width:52px;height:52px;right:12px;bottom:12px}
+}
+.pd-dica{display:none;font-size:12.5px;color:#6B6F78;margin:0 0 10px}
 </style>
 </head>
 <body>
@@ -422,7 +436,7 @@ footer a{color:#D9D5CA}
 
 <section id="painel" style="border-top:1px solid #E3DED2"><div class="wrap">
 <div class="head"><p class="eyebrow">Veja funcionando</p><h2>Um painel de gestão com a cara do seu negócio</h2><p class="muted">Escolha o segmento, troque o período e toque nas linhas. É assim que a sua equipe vê, num lugar só, tudo o que chegou pelo WhatsApp.</p></div>
-<div class="painel-demo" id="painel-demo">
+<p class="pd-dica">Toque nas abas e nas linhas do painel para explorar.</p><div class="pd-escala" id="pd-escala"><div class="painel-demo" id="painel-demo">
 <div class="pd-abas" role="tablist" aria-label="Segmento do painel"><button type="button" role="tab" data-pseg="clinica" aria-selected="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>Clínica · Maré</button><button type="button" role="tab" data-pseg="obra" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg>Engenharia e construção</button><button type="button" role="tab" data-pseg="loja" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.5 11h11L21 8H6.5"/></svg>Loja e revenda</button><button type="button" role="tab" data-pseg="transporte" aria-selected="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Transporte</button></div>
 <div class="pd-corpo">
 <aside class="pd-menu"><div class="marca"><span class="bola" id="pd-bola">C</span><span id="pd-marca">Clínica Exemplo</span></div><nav id="pd-menu-itens" aria-label="Menu do painel de demonstração"></nav></aside>
@@ -436,6 +450,7 @@ footer a{color:#D9D5CA}
 </div>
 </div>
 <div class="pd-cta"><p>Gostou? A gente monta esse painel com os seus dados.</p><div class="bts" id="pd-bts"></div></div>
+</div>
 </div>
 <p class="pd-selo" style="margin-top:12px">Demonstração com dados fictícios. Cada painel é feito sob medida para a rotina da sua equipe.</p>
 </div></section>
@@ -802,6 +817,17 @@ footer a{color:#D9D5CA}
   pdDesenhar();
 })();
 
+
+  (function(){
+    const esc=document.getElementById('pd-escala'),pn=document.getElementById('painel-demo');
+    function ajusta(){
+      if(innerWidth<=860){const k=esc.clientWidth/900;esc.style.setProperty('--k',k);esc.style.height=Math.ceil(pn.offsetHeight*k)+'px';}
+      else{esc.style.removeProperty('--k');esc.style.height='';}
+    }
+    addEventListener('resize',ajusta);
+    if('ResizeObserver' in window)new ResizeObserver(ajusta).observe(pn);
+    ajusta();
+  })();
 </script>
 </body>
 </html>
