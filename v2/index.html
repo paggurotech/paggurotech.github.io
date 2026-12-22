@@ -715,7 +715,7 @@ footer a{color:#D9D5CA}
       pr.append(img, el('b', '', p[1]), el('span', '', p[2])); m.append(pr, el('span', 'h', p[3])); return m;
     }
   }
-  const espera = (ms) => new Promise((r) => setTimeout(r, reduz ? 0 : ms));
+  const espera = (ms) => new Promise((r) => setTimeout(r, ms)); // pausa sempre vale, mesmo com movimento reduzido
   // Só anda enquanto o celular está na tela.
   let naTela = true, acorda = null;
   const visivel = () => naTela ? Promise.resolve() : new Promise((r) => { acorda = r; });
