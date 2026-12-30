@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagguro Tech — Fale com a gente</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Fale com a Pagguro Tech: WhatsApp, Instagram e e-mail.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
@@ -25,6 +27,8 @@ h2{margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:22px;letter-
 .btn.primary small{color:#3A1A0C}
 .btn.primary:hover{background:#F58A5E;border-color:#F58A5E}
 .btn.pending{border-style:dashed;opacity:.75;pointer-events:none}
+.btn .ico{flex:none}
+.btn .txt{flex:1;min-width:0}
 .arrow{flex-shrink:0;font-family:'Space Grotesk',sans-serif;font-size:22px}
 .card{background:#1C2027;border:2px solid #3A3F48;border-radius:16px;padding:22px}
 .card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
@@ -46,11 +50,11 @@ footer{text-align:center;color:#B9B5AB;font-size:14px}
 </header>
 
 <nav class="links" aria-label="Contato">
-<a class="btn primary" id="zap-consultoria" href="#"><span>Contratar a consultoria<small id="zap-consultoria-sub">Fale com a gente no WhatsApp</small></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="btn" id="zap-apresentacao" href="#"><span>Receber a apresentação no WhatsApp<small id="zap-apresentacao-sub">Enviamos o material e tiramos dúvidas</small></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="btn" href="https://www.instagram.com/paggurotech"><span>Instagram<small>Acompanhe o nosso dia a dia</small></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="btn" href="../v2/"><span>Conhecer a Pagguro Tech<small>O que fazemos e como contratar</small></span><span class="arrow" aria-hidden="true">→</span></a>
-<a class="btn" id="email" href="#"><span>E-mail<small id="email-sub">[SEU E-MAIL]</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn primary" id="zap-consultoria" href="#"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg><span class="txt">Contratar a consultoria<small id="zap-consultoria-sub">Fale com a gente no WhatsApp</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn" id="zap-apresentacao" href="#"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span class="txt">Receber a apresentação no WhatsApp<small id="zap-apresentacao-sub">Enviamos o material e tiramos dúvidas</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn" href="https://www.instagram.com/paggurotech"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span class="txt">Instagram<small>Acompanhe o nosso dia a dia</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn" href="../v2/"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="txt">Conhecer a Pagguro Tech<small>O que fazemos e como contratar</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn" id="email" href="#"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="txt">E-mail<small id="email-sub">[SEU E-MAIL]</small></span><span class="arrow" aria-hidden="true">→</span></a>
 </nav>
 
 <section class="card" aria-labelledby="h-consultoria">
