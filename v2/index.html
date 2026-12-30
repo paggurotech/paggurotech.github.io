@@ -372,6 +372,26 @@ footer a{color:#D9D5CA}
 .zap-flutuante{width:52px;height:52px;right:12px;bottom:12px}
 }
 .pd-dica{display:none;font-size:12.5px;color:#6B6F78;margin:0 0 10px}
+/* celular: topo enxuto (um título, uma frase, um botão) */
+@media(max-width:600px){
+.so-largo{display:none!important}
+nav .btn{display:none}
+.hero{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:28px;padding-bottom:56px}
+.hero .txt{gap:18px}
+.hero .eyebrow{display:none}
+h1{font-size:36px;line-height:1.05}
+.hero .sub{font-size:17px}
+.cta .btn{width:100%}
+.selos{font-size:14px;gap:8px 18px}
+.zap-ctrl{display:contents}
+.zap-ctrl .segs{order:0;width:100%;max-width:380px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.zap-ctrl .segs::-webkit-scrollbar{display:none}
+.zap-ctrl .segs button{flex:none;white-space:nowrap}
+.iphone{order:1}
+.zap-rodape{order:2}
+.zap-ctrl label{order:3;width:100%;max-width:380px;margin-top:6px}
+.zap-ctrl input{order:4;max-width:380px}
+}
 </style>
 </head>
 <body>
@@ -385,9 +405,9 @@ footer a{color:#D9D5CA}
 <div class="txt">
 <p class="eyebrow">Consultoria · Automação · IA · Marketing</p>
 <h1>Seu time para de repetir tarefa. <span class="laranja">E volta a vender.</span></h1>
-<p class="muted sub">A Pagguro Tech tira do seu time as tarefas repetidas de atendimento e operação, com automação e IA feitas sob medida para a rotina da sua empresa.</p>
-<div class="cta"><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Pedir o Diagnóstico Parcial</a><a class="btn ghost" href="#planos">Ver os planos</a></div>
-<div class="selos"><span>Gratuito</span><span>Pelo WhatsApp</span><span>No ar em até 72 h</span></div>
+<p class="muted sub">A Pagguro Tech tira do seu time as tarefas repetidas de atendimento e operação<span class="so-largo">, com automação e IA feitas sob medida para a rotina da sua empresa</span>.</p>
+<div class="cta"><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Pedir o Diagnóstico Parcial</a><a class="btn ghost so-largo" href="#planos">Ver os planos</a></div>
+<div class="selos"><span>Gratuito</span><span class="so-largo">Pelo WhatsApp</span><span>No ar em até 72 h</span></div>
 </div>
 <div class="zap-demo">
 <div class="zap-ctrl">
