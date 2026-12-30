@@ -23,13 +23,16 @@ h1{font-size:clamp(40px,6.4vw,72px);line-height:1.02}
 h2{font-size:clamp(30px,4.4vw,48px);line-height:1.06}
 h3{font-size:22px;line-height:1.2}
 p{margin:0;text-wrap:pretty}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #F58A5E;outline-offset:3px;border-radius:8px}
-.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B8431B}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--dq);outline-offset:3px;border-radius:8px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4A4E57}
+:root{--dq:#14171C;--dq-s:#F6F4EE}
+.dark,.top,.mare,.faixa72,.ponte{--dq:#F6F4EE;--dq-s:#14171C}
+.squad,.serv:not(.grande){--dq:#14171C;--dq-s:#F6F4EE}
 .dark{background:#14171C;color:#F6F4EE}
-.dark .eyebrow{color:#F58A5E}
+.dark .eyebrow{color:#D9D5CA}
 .dark .muted{color:#D9D5CA}
 .muted{color:#4A4E57}
-.laranja{color:#F0683A}
+.laranja{display:inline-block;background:var(--dq);color:var(--dq-s);padding:0 .14em;border-radius:.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 section{padding:88px 0}
 .head{display:flex;flex-direction:column;gap:14px;margin-bottom:40px;max-width:780px}
 .head .muted{font-size:19px}
@@ -41,17 +44,17 @@ section{padding:88px 0}
 .brand span{font-weight:500}
 nav{display:flex;gap:22px;align-items:center}
 nav a{color:#D9D5CA;text-decoration:none;font-size:15px;font-weight:500}
-nav a:hover{color:#F58A5E}
+nav a:hover{color:#FFFFFF}
 nav .btn{min-height:42px;padding:8px 18px;font-size:15px;white-space:nowrap}
 @media(max-width:900px){nav a:not(.btn){display:none}}
 .brand div{white-space:nowrap}
 @media(max-width:480px){.brand{font-size:20px}.brand svg{width:36px;height:33px}nav .btn{min-height:40px;padding:8px 14px;font-size:14px}}
 section{scroll-margin-top:72px}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:14px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid #F0683A;background:#F0683A;color:#14171C;transition:transform .15s,background .15s}
-.btn:hover{background:#F58A5E;border-color:#F58A5E;transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:14px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--dq);background:var(--dq);color:var(--dq-s);transition:transform .15s,opacity .15s}
+.btn:hover{opacity:.88;transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:inherit;border-color:#5A606B}
-.btn.ghost:hover{border-color:#F58A5E}
+.btn.ghost:hover{border-color:var(--dq);opacity:1}
 .btn.claro{background:#14171C;border-color:#14171C;color:#F6F4EE}
 .btn.claro:hover{background:#262A31;border-color:#262A31}
 .btn svg{flex:none}
@@ -64,18 +67,18 @@ section{scroll-margin-top:72px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .selos{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:#B9B5AB}
 .selos span{display:inline-flex;align-items:center;gap:8px}
-.selos span::before{content:"";width:8px;height:8px;border-radius:50%;background:#F0683A}
+.selos span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dq)}
 
 /* conversa ilustrativa */
-.fone{position:relative;background:#1C2027;border:2px solid #3A3F48;border-radius:28px;padding:18px;max-width:400px;width:100%;margin:0 auto;box-shadow:0 30px 80px -30px rgba(240,104,58,.35)}
+.fone{position:relative;background:#1C2027;border:2px solid #3A3F48;border-radius:28px;padding:18px;max-width:400px;width:100%;margin:0 auto;box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
 .fone .barra{display:flex;align-items:center;gap:10px;padding:4px 4px 14px;border-bottom:1px solid #2E333B;margin-bottom:14px}
-.fone .av{width:36px;height:36px;border-radius:50%;background:#F0683A;display:grid;place-items:center}
+.fone .av{width:36px;height:36px;border-radius:50%;background:#F6F4EE;display:grid;place-items:center}
 .fone .nome{font-weight:600;font-size:15px}
 .fone .on{font-size:12px;color:#7FD49B}
 .msgs{display:flex;flex-direction:column;gap:10px;font-size:14.5px;line-height:1.4}
 .m{max-width:86%;padding:10px 13px;border-radius:14px;opacity:0;transform:translateY(8px);animation:surge .5s ease forwards}
 .m.ele{background:#2A2F37;align-self:flex-start;border-bottom-left-radius:4px}
-.m.nos{background:#F0683A;color:#14171C;align-self:flex-end;border-bottom-right-radius:4px}
+.m.nos{background:#F6F4EE;color:#14171C;align-self:flex-end;border-bottom-right-radius:4px}
 .m small{display:block;font-size:11px;opacity:.7;margin-top:4px;text-align:right}
 .m:nth-child(1){animation-delay:.3s}.m:nth-child(2){animation-delay:1.1s}.m:nth-child(3){animation-delay:1.9s}.m:nth-child(4){animation-delay:2.7s}.m:nth-child(5){animation-delay:3.5s}
 @keyframes surge{to{opacity:1;transform:none}}
@@ -87,7 +90,7 @@ section{scroll-margin-top:72px}
 @media(max-width:1000px){.dores{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.dores{grid-template-columns:1fr}}
 .dor{background:#FFFDF8;border:2px solid #E3DED2;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.dor .ico{width:44px;height:44px;border-radius:12px;background:#FBE3D9;display:grid;place-items:center}
+.dor .ico{width:44px;height:44px;border-radius:12px;background:#EEEAE1;display:grid;place-items:center}
 .dor h3{font-size:20px}
 .ponte{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:#14171C;color:#F6F4EE;border-radius:20px;padding:28px 32px}
 .ponte p{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.6vw,28px);line-height:1.2;max-width:680px}
@@ -98,34 +101,35 @@ section{scroll-margin-top:72px}
 @media(max-width:1000px){.servicos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.servicos{grid-template-columns:1fr}}
 .serv{background:#FFFDF8;border:2px solid #E3DED2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s,transform .15s}
-.serv:hover{border-color:#F0683A;transform:translateY(-2px)}
+.serv:hover{border-color:#14171C;transform:translateY(-2px)}
 .serv.grande{grid-column:span 2;background:#14171C;border-color:#14171C;color:#F6F4EE}
 @media(max-width:620px){.serv.grande{grid-column:auto}}
 .serv.grande .muted{color:#D9D5CA}
-.serv .ico{width:48px;height:48px;border-radius:14px;background:#F0683A;display:grid;place-items:center}
+.serv .ico{width:48px;height:48px;border-radius:14px;background:#14171C;color:#F6F4EE;display:grid;place-items:center}
+.serv.grande .ico{background:#F6F4EE;color:#14171C}
 .serv h3{font-size:24px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
 .tags span{font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:#F6F4EE;border:1px solid #E3DED2;color:#4A4E57}
 .serv.grande .tags span{background:#1F242B;border-color:#3A3F48;color:#F6F4EE}
 .time{display:flex;flex-wrap:wrap;gap:8px}
-.time span{font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:#F0683A;color:#14171C}
+.time span{font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:#F6F4EE;color:#14171C}
 
 /* soluções */
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:16px}
 .card{background:#FFFDF8;border:2px solid #E3DED2;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
 .dark .card{background:#1C2027;border-color:#3A3F48}
-.card .step{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B8431B}
-.dark .card .step{color:#F58A5E}
+.card .step{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4A4E57}
+.dark .card .step{color:#D9D5CA}
 .promessa{font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2}
 .lista{margin:2px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
-.lista li::marker{color:#F0683A}
+.lista li::marker{color:var(--dq)}
 .nota{font-size:14px;color:#6B6F78;margin-top:auto;padding-top:6px}
 .dark .nota{color:#9A9FA8}
 
 /* passos */
 .passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:p}
 .passo{position:relative;background:#FFFDF8;border:2px solid #E3DED2;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:10px}
-.passo .n{font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;line-height:1;color:#F0683A}
+.passo .n{font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;line-height:1;color:var(--dq)}
 
 /* planos */
 .abas-titulo{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
@@ -133,9 +137,9 @@ section{scroll-margin-top:72px}
 .planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
 @media(max-width:900px){.planos{grid-template-columns:1fr}}
 .plano{position:relative;background:#1C2027;border:2px solid #3A3F48;border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;gap:14px}
-.plano.destaque{border-color:#F0683A;background:linear-gradient(180deg,#2A1D18 0%,#1C2027 55%)}
-.plano .tag{position:absolute;top:-13px;left:24px;background:#F0683A;color:#14171C;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
-.plano .ritmo{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#F58A5E}
+.plano.destaque{border-color:#F6F4EE;background:linear-gradient(180deg,#2C313A 0%,#1C2027 55%)}
+.plano .tag{position:absolute;top:-13px;left:24px;background:#F6F4EE;color:#14171C;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.plano .ritmo{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#D9D5CA}
 .plano h4{font-family:'Space Grotesk',sans-serif;font-size:30px;margin:0;letter-spacing:-0.02em}
 .plano .pra{color:#D9D5CA;font-size:16px}
 .plano ul{list-style:none;margin:4px 0 8px;padding:0;display:flex;flex-direction:column;gap:10px;font-size:16px}
@@ -147,16 +151,16 @@ section{scroll-margin-top:72px}
 .fase{padding:28px;display:flex;flex-direction:column;gap:10px;background:#1C2027}
 .fase + .fase{border-left:2px solid #3A3F48}
 @media(max-width:900px){.fase + .fase{border-left:0;border-top:2px solid #3A3F48}}
-.fase .k{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;color:#F0683A}
+.fase .k{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;color:var(--dq)}
 .fase h4{font-family:'Space Grotesk',sans-serif;font-size:24px;margin:0}
-.squad{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center;background:#F0683A;color:#14171C;border-radius:22px;padding:30px 32px}
+.squad{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center;background:#F6F4EE;color:#14171C;border-radius:22px;padding:30px 32px}
 @media(max-width:760px){.squad{grid-template-columns:1fr}}
 .squad h4{font-family:'Space Grotesk',sans-serif;font-size:28px;margin:0 0 8px}
 .planos-rodape{margin-top:28px;color:#B9B5AB;font-size:15px;max-width:820px}
 
 /* prova */
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
-.num{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:700;line-height:1;color:#F0683A;letter-spacing:-0.03em}
+.num{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:700;line-height:1;color:var(--dq);letter-spacing:-0.03em}
 .logos-title{margin:56px 0 20px;font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#9A9FA8}
 .logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:36px 32px;align-items:center}
 .logos li{display:flex;align-items:center}
@@ -168,7 +172,7 @@ section{scroll-margin-top:72px}
 details{background:#FFFDF8;border:2px solid #E3DED2;border-radius:16px;padding:0 24px}
 summary{cursor:pointer;list-style:none;padding:20px 0;font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700;display:flex;justify-content:space-between;gap:16px;align-items:center}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:28px;color:#F0683A;line-height:1}
+summary::after{content:"+";font-size:28px;color:var(--dq);line-height:1}
 details[open] summary::after{content:"–"}
 details p{padding:0 0 22px;color:#4A4E57}
 
@@ -177,22 +181,22 @@ details p{padding:0 0 22px;color:#4A4E57}
 .final .wrap{display:flex;flex-direction:column;gap:22px}
 .social{display:flex;flex-wrap:wrap;gap:28px}
 .social a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#D9D5CA;text-decoration:none;font-weight:600}
-.social a:hover{color:#F58A5E}
+.social a:hover{color:#FFFFFF}
 footer{padding:28px 0;font-size:14px;color:#B9B5AB;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #262A31;margin-top:40px}
 footer a{color:#D9D5CA}
-.zap-flutuante{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#F0683A;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
-.zap-flutuante:hover{background:#F58A5E}
+.zap-flutuante{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#14171C;border:2px solid #F6F4EE;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
+.zap-flutuante:hover{background:#262A31}
 
 /* ===== Réplica do WhatsApp (Maré) ===== */
 .zap-demo{display:flex;flex-direction:column;gap:14px;align-items:center}
 .zap-ctrl{width:100%;max-width:380px;display:flex;flex-direction:column;gap:10px}
 .zap-ctrl label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#B9B5AB}
 .zap-ctrl input{width:100%;min-height:46px;border-radius:12px;border:2px solid #3A3F48;background:#1C2027;color:#F6F4EE;padding:10px 14px;font:inherit;font-size:16px}
-.zap-ctrl input:focus{outline:none;border-color:#F0683A}
+.zap-ctrl input:focus{outline:none;border-color:#F6F4EE}
 .segs{display:flex;flex-wrap:wrap;gap:8px}
 .segs button{font:inherit;font-size:13.5px;font-weight:600;min-height:36px;padding:5px 12px;border-radius:999px;border:2px solid #3A3F48;background:transparent;color:#D9D5CA;cursor:pointer}
-.segs button[aria-pressed="true"]{background:#F0683A;border-color:#F0683A;color:#14171C}
-.iphone{position:relative;width:100%;max-width:380px;border-radius:46px;padding:12px;background:#0B0D10;border:1px solid #2E333B;box-shadow:0 40px 90px -30px rgba(240,104,58,.45),inset 0 0 0 2px #22262C}
+.segs button[aria-pressed="true"]{background:#F6F4EE;border-color:#F6F4EE;color:#14171C}
+.iphone{position:relative;width:100%;max-width:380px;border-radius:46px;padding:12px;background:#0B0D10;border:1px solid #2E333B;box-shadow:0 40px 90px -30px rgba(0,0,0,.7),inset 0 0 0 2px #22262C}
 .iphone .tela{position:relative;border-radius:36px;overflow:hidden;height:560px;display:flex;flex-direction:column;background:#EFEAE2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#111B21}
 .iphone .ilha{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#000;z-index:3}
 .wa-status{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 4px;font-size:14px;font-weight:600;background:#F6F6F6}
@@ -218,7 +222,7 @@ footer a{color:#D9D5CA}
 .wa-m .doc{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.05);border-radius:6px;padding:8px;margin-bottom:4px}
 .wa-m .doc i{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:#E53935;border-radius:3px;padding:3px 4px}
 .wa-m .prod{display:flex;flex-direction:column;gap:6px;margin:-2px -4px 4px}
-.wa-m .prod .img{height:92px;border-radius:6px;background:linear-gradient(135deg,#FBE3D9,#F6F4EE);display:grid;place-items:center}
+.wa-m .prod .img{height:92px;border-radius:6px;background:linear-gradient(135deg,#E3DED2,#F6F4EE);display:grid;place-items:center}
 .wa-m .prod b{font-size:14px}
 .wa-bots{align-self:flex-start;display:flex;flex-direction:column;gap:3px;width:82%;animation:waIn .25s ease}
 .wa-bots span{background:#fff;color:#008069;text-align:center;font-size:14.5px;font-weight:500;padding:9px;border-radius:8px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
@@ -233,7 +237,7 @@ footer a{color:#D9D5CA}
 .wa-input .mic{width:34px;height:34px;border-radius:50%;background:#00A884;display:grid;place-items:center}
 .selo-demo{position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:5;background:#F6F4EE;color:#14171C;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
 .zap-rodape{font-size:13px;color:#9A9FA8;text-align:center;max-width:380px}
-.zap-rodape b{color:#F58A5E}
+.zap-rodape b{color:#F6F4EE}
 @media(prefers-reduced-motion:reduce){.wa-m,.wa-bots{animation:none}.wa-dig i{animation:none}}
 
 /* ===== Maré ===== */
@@ -257,16 +261,16 @@ footer a{color:#D9D5CA}
 .mare .aviso{font-size:13.5px;color:#9CC5BB}
 
 /* ===== Painel interativo ===== */
-.painel-demo{background:#0F1216;border:1px solid #2E333B;border-radius:24px;overflow:hidden;box-shadow:0 40px 100px -40px rgba(240,104,58,.4)}
+.painel-demo{background:#0F1216;border:1px solid #2E333B;border-radius:24px;overflow:hidden;box-shadow:0 40px 100px -40px rgba(0,0,0,.45)}
 .pd-abas{display:flex;gap:6px;flex-wrap:wrap;padding:14px;border-bottom:1px solid #22262C;background:#14171C}
 .pd-abas button{font:inherit;font-size:14.5px;font-weight:600;min-height:40px;padding:8px 16px;border-radius:12px;border:1px solid #2E333B;background:#1A1E24;color:#D9D5CA;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
-.pd-abas button[aria-selected="true"]{background:var(--cor,#F0683A);border-color:var(--cor,#F0683A);color:#14171C}
+.pd-abas button[aria-selected="true"]{background:var(--cor,#14171C);border-color:var(--cor,#14171C);color:#14171C}
 .pd-corpo{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:520px}
 @media(max-width:860px){.pd-corpo{grid-template-columns:1fr}.pd-menu{display:none!important}}
 .pd-menu{background:#14171C;border-right:1px solid #22262C;padding:18px 12px;display:flex;flex-direction:column;gap:4px}
 .pd-menu nav{display:flex;flex-direction:column;align-items:stretch;gap:4px}
 .pd-menu .marca{display:flex;align-items:center;gap:10px;padding:4px 8px 16px;font-weight:700;color:#F6F4EE;font-size:15px;line-height:1.2}
-.pd-menu .marca .bola{width:32px;height:32px;border-radius:10px;background:var(--cor,#F0683A);display:grid;place-items:center;color:#14171C;font-weight:800;flex:none}
+.pd-menu .marca .bola{width:32px;height:32px;border-radius:10px;background:var(--cor,#14171C);display:grid;place-items:center;color:#14171C;font-weight:800;flex:none}
 .pd-menu a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:#9A9FA8;text-decoration:none;font-size:14.5px}
 .pd-menu a.on{background:#1F242B;color:#F6F4EE}
 .pd-main{padding:22px;display:flex;flex-direction:column;gap:18px;min-width:0}
@@ -289,18 +293,18 @@ footer a{color:#D9D5CA}
 .pd-caixa h4 small{font-family:'Inter',sans-serif;font-size:12.5px;color:#9A9FA8;font-weight:500}
 .pd-linhas{display:flex;flex-direction:column;gap:8px}
 .pd-linha{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:#14171C;border:1px solid #22262C;cursor:pointer;transition:border-color .15s}
-.pd-linha:hover,.pd-linha.on{border-color:var(--cor,#F0683A)}
+.pd-linha:hover,.pd-linha.on{border-color:var(--cor,#14171C)}
 .pd-linha .hora{font-family:'Space Grotesk',sans-serif;font-weight:700;color:#F6F4EE;font-size:15px;min-width:48px}
 .pd-linha .q b{display:block;color:#F6F4EE;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pd-linha .q span{display:block;color:#9A9FA8;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .pill.v{background:rgba(127,212,155,.15);color:#7FD49B}
 .pill.a{background:rgba(245,190,80,.15);color:#F5BE50}
-.pill.l{background:rgba(240,104,58,.15);color:#F58A5E}
+.pill.l{background:rgba(246,244,238,.12);color:#D9D5CA}
 .pill.c{background:rgba(127,203,184,.15);color:#7FCBB8}
 .pd-barras{display:flex;align-items:flex-end;gap:8px;height:280px;padding-top:8px}
 .pd-barras div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
-.pd-barras i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--cor,#F0683A),color-mix(in srgb,var(--cor,#F0683A) 30%,transparent));transition:height .6s cubic-bezier(.2,.8,.2,1)}
+.pd-barras i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--cor,#14171C),color-mix(in srgb,var(--cor,#14171C) 30%,transparent));transition:height .6s cubic-bezier(.2,.8,.2,1)}
 .pd-barras small{font-size:11.5px;color:#9A9FA8}
 .pd-det{margin-top:12px;padding:12px;border-radius:12px;background:#14171C;border:1px dashed #3A3F48;color:#D9D5CA;font-size:14px;min-height:64px}
 .pd-det b{color:#F6F4EE}
@@ -312,21 +316,20 @@ footer a{color:#D9D5CA}
 
 
 /* faixa 72 h */
-.faixa72{background:#F0683A;color:#14171C}
+.faixa72{background:#262A31;color:#F6F4EE;border-top:1px solid #3A3F48}
 .faixa72 .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;padding-top:30px;padding-bottom:30px}
 @media(max-width:900px){.faixa72 .wrap{grid-template-columns:1fr;gap:16px}}
 .faixa72 .num72{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(56px,8vw,88px);line-height:.9;letter-spacing:-0.04em}
 .faixa72 .num72 small{display:block;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
 .faixa72 h2{font-size:clamp(24px,3vw,34px)}
 .faixa72 ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.faixa72 li{background:#14171C;color:#F6F4EE;font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px}
-.faixa72 .btn{background:#14171C;border-color:#14171C;color:#F6F4EE}
-.faixa72 .btn:hover{background:#262A31;border-color:#262A31}
+.faixa72 li{background:transparent;border:1.5px solid #5A606B;color:#F6F4EE;font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px}
+.faixa72 .btn{background:#F6F4EE;border-color:#F6F4EE;color:#14171C}
 
 /* painel claro */
 #painel{background:#F6F4EE;color:#16181D}
 #painel .muted{color:#4A4E57}
-#painel .eyebrow{color:#B8431B}
+#painel .eyebrow{color:#4A4E57}
 #painel .pd-selo{color:#6B6F78}
 .painel-demo{background:#FFFFFF;border-color:#E3DED2;box-shadow:0 40px 90px -45px rgba(20,23,28,.35)}
 .pd-abas{background:#FFFFFF;border-bottom-color:#EEEAE1}
@@ -350,7 +353,7 @@ footer a{color:#D9D5CA}
 .pd-linha .q span{color:#6B6F78}
 .pill.v{background:#E4F5EA;color:#1F7A44}
 .pill.a{background:#FDF1D8;color:#8A5A00}
-.pill.l{background:#FBE3D9;color:#B8431B}
+.pill.l{background:#EEEAE1;color:#4A4E57}
 .pill.c{background:#DFF1EC;color:#0E6B5C}
 .pd-barras small{color:#6B6F78}
 .pd-det{background:#FBFAF7;border-color:#E3DED2;color:#4A4E57}
@@ -442,15 +445,15 @@ h1{font-size:36px;line-height:1.05}
 <section id="servicos"><div class="wrap">
 <div class="head"><p class="eyebrow">O que fazemos</p><h2>Tecnologia, IA e marketing. Um time só.</h2><p class="muted">Da estratégia à execução: a gente pensa, constrói e cuida do crescimento da sua empresa, sem você precisar juntar vários fornecedores.</p></div>
 <div class="servicos">
-<div class="serv grande"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Marketing digital com time criativo</h3><p class="muted">Consultoria em marketing com quem faz de verdade: designer, storymaker e filmmaker trabalhando junto com a IA para a sua marca aparecer todo dia.</p>
+<div class="serv grande"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Marketing digital com time criativo</h3><p class="muted">Consultoria em marketing com quem faz de verdade: designer, storymaker e filmmaker trabalhando junto com a IA para a sua marca aparecer todo dia.</p>
 <div class="time"><span>Designer</span><span>Storymaker</span><span>Filmmaker</span></div>
 <div class="tags"><span>Conteúdo automatizado para Instagram</span><span>Tráfego pago</span><span>Conteúdo orgânico</span><span>Edição de vídeo com IA</span><span>Posicionamento e calendário</span></div></div>
-<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Consultorias</h3><p class="muted">Encontros online para decidir o que fazer primeiro em tecnologia, IA e marketing. A gente orienta, sua equipe executa.</p><div class="tags"><span>Tecnologia</span><span>IA</span><span>Marketing</span></div></div>
-<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l3-8 4 16 3-8h2"/></svg></div><h3>Automação</h3><p class="muted">Atendimento no WhatsApp, orçamentos, relatórios e rotinas que hoje são feitas à mão passam a rodar sozinhas.</p><div class="tags"><span>WhatsApp</span><span>Planilhas e sistemas</span><span>Integrações</span></div></div>
-<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div><h3>Agentes de IA</h3><p class="muted">Agentes que atendem, pesquisam, organizam e executam tarefas em SAP, TOTVS, Microsoft 365 e sistemas web.</p><div class="tags"><span>Atendimento</span><span>Operação</span><span>Back-office</span></div></div>
-<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.2 1-4 4-4"/></svg></div><h3>Criação de comunidades</h3><p class="muted">Estrutura, conteúdo e rotina para reunir seus clientes em torno da marca, com engajamento que se mantém.</p><div class="tags"><span>Grupos e canais</span><span>Conteúdo exclusivo</span><span>Engajamento</span></div></div>
-<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><h3>Produtos digitais e físicos</h3><p class="muted">Da ideia ao lançamento: apps, plataformas, cursos e produtos físicos, com desenho, construção e divulgação.</p><div class="tags"><span>Apps e plataformas</span><span>Infoprodutos</span><span>Produtos físicos</span></div></div>
-<div class="serv grande"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 2.7-5 6-5s6 2 6 5M10 20c0-3 2.7-5 6-5s6 2 6 5"/></svg></div><h3>Alocação de squad</h3><p class="muted">Um time da Pagguro Tech dentro da sua empresa: desenvolvimento, dados, design e conteúdo integrados às suas prioridades.</p><div class="tags"><span>Desenvolvimento</span><span>Dados</span><span>Design e conteúdo</span></div></div>
+<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Consultorias</h3><p class="muted">Encontros online para decidir o que fazer primeiro em tecnologia, IA e marketing. A gente orienta, sua equipe executa.</p><div class="tags"><span>Tecnologia</span><span>IA</span><span>Marketing</span></div></div>
+<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l3-8 4 16 3-8h2"/></svg></div><h3>Automação</h3><p class="muted">Atendimento no WhatsApp, orçamentos, relatórios e rotinas que hoje são feitas à mão passam a rodar sozinhas.</p><div class="tags"><span>WhatsApp</span><span>Planilhas e sistemas</span><span>Integrações</span></div></div>
+<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div><h3>Agentes de IA</h3><p class="muted">Agentes que atendem, pesquisam, organizam e executam tarefas em SAP, TOTVS, Microsoft 365 e sistemas web.</p><div class="tags"><span>Atendimento</span><span>Operação</span><span>Back-office</span></div></div>
+<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.2 1-4 4-4"/></svg></div><h3>Criação de comunidades</h3><p class="muted">Estrutura, conteúdo e rotina para reunir seus clientes em torno da marca, com engajamento que se mantém.</p><div class="tags"><span>Grupos e canais</span><span>Conteúdo exclusivo</span><span>Engajamento</span></div></div>
+<div class="serv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><h3>Produtos digitais e físicos</h3><p class="muted">Da ideia ao lançamento: apps, plataformas, cursos e produtos físicos, com desenho, construção e divulgação.</p><div class="tags"><span>Apps e plataformas</span><span>Infoprodutos</span><span>Produtos físicos</span></div></div>
+<div class="serv grande"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 2.7-5 6-5s6 2 6 5M10 20c0-3 2.7-5 6-5s6 2 6 5"/></svg></div><h3>Alocação de squad</h3><p class="muted">Um time da Pagguro Tech dentro da sua empresa: desenvolvimento, dados, design e conteúdo integrados às suas prioridades.</p><div class="tags"><span>Desenvolvimento</span><span>Dados</span><span>Design e conteúdo</span></div></div>
 </div>
 </div></section>
 
@@ -497,10 +500,10 @@ h1{font-size:36px;line-height:1.05}
 <section id="dores" style="padding-top:0"><div class="wrap">
 <div class="head"><p class="eyebrow">Você se reconhece?</p><h2>O dia acaba e o trabalho de verdade ficou para amanhã</h2><p class="muted">Quase toda empresa perde horas nas mesmas quatro situações. É por elas que a gente começa.</p></div>
 <div class="dores">
-<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Mensagem que chega fora do horário</h3><p class="muted">O cliente chama à noite ou no fim de semana e, quando alguém responde, ele já fechou com outro.</p></div>
-<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Orçamento montado à mão</h3><p class="muted">Alguém lê a conversa, pergunta tudo de novo e copia os dados para a planilha, um pedido por vez.</p></div>
-<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg></div><h3>A mesma pergunta o dia inteiro</h3><p class="muted">Horário, preço, disponibilidade, "chegou minha encomenda?". Respostas que já existem, digitadas toda vez.</p></div>
-<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Planilha que ninguém confia</h3><p class="muted">Cada um tem a sua versão, o relatório leva horas e a decisão sai no chute.</p></div>
+<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Mensagem que chega fora do horário</h3><p class="muted">O cliente chama à noite ou no fim de semana e, quando alguém responde, ele já fechou com outro.</p></div>
+<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Orçamento montado à mão</h3><p class="muted">Alguém lê a conversa, pergunta tudo de novo e copia os dados para a planilha, um pedido por vez.</p></div>
+<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg></div><h3>A mesma pergunta o dia inteiro</h3><p class="muted">Horário, preço, disponibilidade, "chegou minha encomenda?". Respostas que já existem, digitadas toda vez.</p></div>
+<div class="dor"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Planilha que ninguém confia</h3><p class="muted">Cada um tem a sua versão, o relatório leva horas e a decisão sai no chute.</p></div>
 </div>
 <div class="ponte"><p>Nada disso precisa de mais gente. Precisa de um processo que <span class="laranja">anda sozinho</span>.</p><a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Quero ver o que dá para automatizar</a></div>
 </div></section>
@@ -513,7 +516,7 @@ h1{font-size:36px;line-height:1.05}
 <div class="card"><p class="step">Comércio, revendas e serviços</p><p class="promessa">O cliente escolhe, o pedido chega pronto.</p><ul class="lista muted"><li>Catálogo online por marca ou categoria, com botão que abre o WhatsApp já dizendo o produto</li><li>Pedido de orçamento com fotos e medidas, sem formulário genérico</li><li>Respostas automáticas para disponibilidade, horário e condição</li></ul></div>
 <div class="card"><p class="step">Qualquer empresa</p><p class="promessa">Da planilha ao sistema, sem trocar tudo de uma vez.</p><ul class="lista muted"><li>Planilha que vira sistema, com acesso pelo celular</li><li>Relatório que se monta sozinho, ligado às fontes</li><li>Agentes de IA que executam rotinas em SAP, TOTVS, Microsoft 365 e sistemas web</li></ul></div>
 </div>
-<p class="muted" style="margin-top:28px;font-size:16px">Veja exemplos em vídeo no <a href="https://www.instagram.com/paggurotech" style="color:#F58A5E" target="_blank" rel="noopener">Instagram da Pagguro Tech</a>.</p>
+<p class="muted" style="margin-top:28px;font-size:16px">Veja exemplos em vídeo no <a href="https://www.instagram.com/paggurotech" style="color:#F6F4EE" target="_blank" rel="noopener">Instagram da Pagguro Tech</a>.</p>
 </div></section>
 
 <section id="como"><div class="wrap">
@@ -533,9 +536,9 @@ h1{font-size:36px;line-height:1.05}
 <div class="plano">
 <p class="ritmo">Mensal</p><h4>Rumo</h4><p class="pra">Para quem quer começar com um norte claro, sem mudar a rotina.</p>
 <ul>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro por mês</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Prioridades do mês: o que automatizar primeiro</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Indicação de ferramentas para o seu caso</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro por mês</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Prioridades do mês: o que automatizar primeiro</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Indicação de ferramentas para o seu caso</li>
 </ul>
 <a class="btn ghost" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20saber%20do%20plano%20mensal%20%28Rumo%29%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Quero o plano Rumo</a>
 </div>
@@ -543,20 +546,20 @@ h1{font-size:36px;line-height:1.05}
 <span class="tag">Equilíbrio</span>
 <p class="ritmo">Quinzenal</p><h4>Ritmo</h4><p class="pra">Para quem já sabe o que quer mudar e precisa de acompanhamento de perto.</p>
 <ul>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro a cada 15 dias</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Plano de ação com responsáveis da sua equipe</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Revisão do que foi feito a cada encontro</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tecnologia, IA e marketing digital no mesmo plano</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro a cada 15 dias</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Plano de ação com responsáveis da sua equipe</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Revisão do que foi feito a cada encontro</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tecnologia, IA e marketing digital no mesmo plano</li>
 </ul>
 <a class="btn" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20saber%20do%20plano%20quinzenal%20%28Ritmo%29%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Quero o plano Ritmo</a>
 </div>
 <div class="plano">
 <p class="ritmo">Semanal</p><h4>Tração</h4><p class="pra">Para quem está implantando agora e quer velocidade.</p>
 <ul>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro por semana</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Acompanhamento da implantação, passo a passo</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Treinamento da equipe nas novas ferramentas</li>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F0683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Ajustes de rota a cada semana</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>1 encontro por semana</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Acompanhamento da implantação, passo a passo</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Treinamento da equipe nas novas ferramentas</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Ajustes de rota a cada semana</li>
 </ul>
 <a class="btn ghost" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20saber%20do%20plano%20semanal%20%28Tra%C3%A7%C3%A3o%29%20da%20Pagguro%20Tech." target="_blank" rel="noopener">Quero o plano Tração</a>
 </div>
@@ -615,7 +618,7 @@ h1{font-size:36px;line-height:1.05}
 </div></section>
 </main>
 
-<a class="zap-flutuante" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." aria-label="Falar com a Pagguro Tech no WhatsApp" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14171C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg></a>
+<a class="zap-flutuante" href="https://wa.me/556190003983?text=Ol%C3%A1%21%20Quero%20o%20Diagn%C3%B3stico%20Parcial%20da%20Pagguro%20Tech." aria-label="Falar com a Pagguro Tech no WhatsApp" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F6F4EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg></a>
 <script>
 
 // Demonstrações da landing: réplica do WhatsApp (Maré e outros segmentos) e painel de gestão.
@@ -643,7 +646,7 @@ h1{font-size:36px;line-height:1.05}
       ],
     },
     obra: {
-      rotulo: 'Engenharia e construção', padrao: 'Construtora Exemplo', cor: '#F0683A', av: 'letra',
+      rotulo: 'Engenharia e construção', padrao: 'Construtora Exemplo', cor: '#B9B5AB', av: 'letra',
       sub: 'conta comercial',
       chat: [
         ['dia', 'Hoje'],
@@ -731,7 +734,7 @@ h1{font-size:36px;line-height:1.05}
     }
     if (t === 'prod') {
       const m = el('div', 'wa-m ele'); const pr = el('div', 'prod');
-      const img = el('div', 'img'); img.innerHTML = '<svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#B8431B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h11l2 3h5v3h-5l-2 3H8l-1-3H3z"/><path d="M8 18v3"/></svg>';
+      const img = el('div', 'img'); img.innerHTML = '<svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#4A4E57" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h11l2 3h5v3h-5l-2 3H8l-1-3H3z"/><path d="M8 18v3"/></svg>';
       pr.append(img, el('b', '', p[1]), el('span', '', p[2])); m.append(pr, el('span', 'h', p[3])); return m;
     }
   }
@@ -780,7 +783,7 @@ h1{font-size:36px;line-height:1.05}
       cta: [['Agendar uma demonstração da Maré', 'Quero agendar uma demonstração da Maré para a minha clínica.'], ['Cotar', 'Quero cotar a Maré para a minha clínica.'], ['Falar agora', 'Quero falar agora sobre a Maré.']],
     },
     obra: {
-      cor: '#F0683A', titulo: 'Obras e orçamentos', menu: ['Início', 'Obras', 'Orçamentos', 'Visitas técnicas', 'Compras'],
+      cor: '#B9B5AB', titulo: 'Obras e orçamentos', menu: ['Início', 'Obras', 'Orçamentos', 'Visitas técnicas', 'Compras'],
       kpis: [['Orçamentos pedidos', [6, 31, 118]], ['Visitas agendadas', [3, 12, 44]], ['Obras em andamento', [8, 8, 9]], ['Medições pendentes', [2, 4, 7]]],
       lista: [['08:00', 'Reforma apto 120 m²', 'Goiânia · planta recebida', 'Visita', 'c'], ['09:30', 'Galpão 800 m²', 'Aparecida · etapa estrutura', 'No prazo', 'v'], ['11:00', 'Fachada comercial', 'Centro · aguarda material', 'Atenção', 'a'], ['14:00', 'Casa térrea', 'Orçamento enviado ontem', 'Proposta', 'l'], ['16:00', 'Laje e cobertura', 'Medição da 3ª etapa', 'Medição', 'c']],
       barras: ['Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'], valores: [62, 70, 58, 81, 76, 88], grafico: 'Avanço físico médio (%)',
